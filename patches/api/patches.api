@@ -176,6 +176,30 @@ public final class app/revanced/patches/crunchyroll/ads/HideAdsPatchKt {
 	public static final fun getHideAdsPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
 }
 
+public final class app/revanced/patches/dcinside/ads/DimensPatchKt {
+	public static final fun getDimensPatch ()Lapp/revanced/patcher/patch/ResourcePatch;
+}
+
+public final class app/revanced/patches/dcinside/ads/DisableAdControllerPatchKt {
+	public static final fun getDisableAdControllerPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/ads/DisableCommentAdPatchKt {
+	public static final fun getDisableCommentAdPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/ads/HideMainAdPatchKt {
+	public static final fun getHideMainAdPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/integrity/BypassGetTextPatchKt {
+	public static final fun getBypassGetTextPath ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/onestore/EnableOnestoreFeaturePatchKt {
+	public static final fun getEnableOnestoreFeaturePatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
 public final class app/revanced/patches/duolingo/ad/DisableAdsPatchKt {
 	public static final fun getDisableAdsPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
 }
