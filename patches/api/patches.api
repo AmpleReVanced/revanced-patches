@@ -196,6 +196,10 @@ public final class app/revanced/patches/dcinside/integrity/BypassGetTextPatchKt 
 	public static final fun getBypassGetTextPath ()Lapp/revanced/patcher/patch/BytecodePatch;
 }
 
+public final class app/revanced/patches/dcinside/misc/DisableUpdateCheckPatchKt {
+	public static final fun getDisableUpdateCheckPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
 public final class app/revanced/patches/dcinside/onestore/EnableOnestoreFeaturePatchKt {
 	public static final fun getEnableOnestoreFeaturePatch ()Lapp/revanced/patcher/patch/BytecodePatch;
 }
