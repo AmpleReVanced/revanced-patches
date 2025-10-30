@@ -60,6 +60,10 @@ public final class app/revanced/patches/all/misc/connectivity/wifi/spoof/SpoofWi
 	public static final fun getSpoofWifiPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
 }
 
+public final class app/revanced/patches/all/misc/customcertificates/CustomCertificatesPatchKt {
+	public static final fun getCustomNetworkSecurityPatch ()Lapp/revanced/patcher/patch/ResourcePatch;
+}
+
 public final class app/revanced/patches/all/misc/debugging/EnableAndroidDebuggingPatchKt {
 	public static final fun getEnableAndroidDebuggingPatch ()Lapp/revanced/patcher/patch/ResourcePatch;
 }
@@ -110,6 +114,14 @@ public final class app/revanced/patches/all/misc/screencapture/RemoveScreenCaptu
 
 public final class app/revanced/patches/all/misc/screenshot/RemoveScreenshotRestrictionPatchKt {
 	public static final fun getRemoveScreenshotRestrictionPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/all/misc/shareduserid/AddSharedUserIdPatchKt {
+	public static field sharedUserIdOption Lapp/revanced/patcher/patch/Option;
+	public static final fun getAddSharedUserIdPatch ()Lapp/revanced/patcher/patch/ResourcePatch;
+	public static final fun getSharedUserIdOption ()Lapp/revanced/patcher/patch/Option;
+	public static final fun setOrGetFallbackSharedUserId (Ljava/lang/String;)Ljava/lang/String;
+	public static final fun setSharedUserIdOption (Lapp/revanced/patcher/patch/Option;)V
 }
 
 public final class app/revanced/patches/all/misc/shortcut/sharetargets/RemoveShareTargetsPatchKt {
@@ -202,6 +214,10 @@ public final class app/revanced/patches/dcinside/misc/DisableUpdateCheckPatchKt 
 
 public final class app/revanced/patches/dcinside/onestore/EnableOnestoreFeaturePatchKt {
 	public static final fun getEnableOnestoreFeaturePatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/packagename/UpdateProviderPatchKt {
+	public static final fun getUpdateProviderPatch ()Lapp/revanced/patcher/patch/ResourcePatch;
 }
 
 public final class app/revanced/patches/duolingo/ad/DisableAdsPatchKt {
