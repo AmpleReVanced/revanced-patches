@@ -196,6 +196,51 @@ public final class app/revanced/patches/crunchyroll/ads/HideAdsPatchKt {
 	public static final fun getHideAdsPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
 }
 
+public final class app/revanced/patches/dcinside/ads/DimensPatchKt {
+	public static final fun getDimensPatch ()Lapp/revanced/patcher/patch/ResourcePatch;
+}
+
+public final class app/revanced/patches/dcinside/ads/DisableAdControllerPatchKt {
+	public static final fun getDisableAdControllerPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/ads/DisableCommentAdPatchKt {
+	public static final fun getDisableCommentAdPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/ads/DisableImageAdPatchKt {
+	public static final fun getDisableImageAdPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/ads/HideMainAdPatchKt {
+	public static final fun getHideMainAdPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/ads/fingerprints/DimensFingerprintKt {
+	public static final fun getGetMinimumDimensFingerprint ()Lapp/revanced/patcher/Fingerprint;
+	public static final fun getReadFooterAdContainerSetupFingerprint ()Lapp/revanced/patcher/Fingerprint;
+}
+
+public final class app/revanced/patches/dcinside/integrity/BypassGetTextPatchKt {
+	public static final fun getBypassGetTextPath ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/integrity/SpoofSignaturePatchKt {
+	public static final fun getSpoofSignaturePatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/misc/DisableUpdateCheckPatchKt {
+	public static final fun getDisableUpdateCheckPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/onestore/EnableOnestoreFeaturePatchKt {
+	public static final fun getEnableOnestoreFeaturePatch ()Lapp/revanced/patcher/patch/BytecodePatch;
+}
+
+public final class app/revanced/patches/dcinside/packagename/UpdateProviderPatchKt {
+	public static final fun getUpdateProviderPatch ()Lapp/revanced/patcher/patch/ResourcePatch;
+}
+
 public final class app/revanced/patches/disneyplus/ads/SkipAdsPatchKt {
 	public static final fun getSkipAdsPatch ()Lapp/revanced/patcher/patch/BytecodePatch;
 }
