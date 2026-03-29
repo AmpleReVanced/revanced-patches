@@ -1,3 +1,9 @@
+# [1.0.0-dev.3](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.0-dev.2...v1.0.0-dev.3) (2026-03-29)
+
+### Bug Fixes
+
+* **dcinside:** fixed an issue finding invalid extensions ([b3445fd](https://github.com/AmpleReVanced/revanced-patches/commit/b3445fd9be8ee7e3e43e4be4f07269c6c3e1566a))
+
 # [1.0.0-dev.2](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-03-29)
 
 ### Reverts
