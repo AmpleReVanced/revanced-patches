@@ -1,0 +1,137 @@
+{
+  "version": "1.0.0-dev.1",
+  "patches": [
+    {
+      "name": "Bypass getText",
+      "description": "Bypasses the integrity check for getText.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Dimens Patch",
+      "description": "reassigns ad_minimum_height to 0dp to remove ads from the app.",
+      "use": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Disable Comment Ad",
+      "description": "Disables the comment ad in the app.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Disable Image Ad",
+      "description": "Disables the image ad in the app.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Disable Sentry telemetry",
+      "description": "Disables Sentry telemetry. See https://sentry.io/for/android/ for more information.",
+      "use": false,
+      "dependencies": [],
+      "compatiblePackages": null,
+      "options": []
+    },
+    {
+      "name": "Disable ad controller",
+      "description": "Disables the ad controller that manages ads in the app.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Disable update check",
+      "description": "Disables the app's update check.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Enable OneStore feature",
+      "description": "Enables the OneStore feature in DC Inside app.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Hide Main Ad",
+      "description": "Hides the main ad in the app.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Spoof Signature",
+      "description": "Spoofs the app signature to bypass integrity checks.",
+      "use": true,
+      "dependencies": [],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Update Provider Patch",
+      "description": "It allows you to install the clone app just like the original.",
+      "use": false,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    }
+  ]
+}
