@@ -1,6 +1,20 @@
 {
-  "version": "1.0.0-dev.4",
+  "version": "v1.0.0-dev.4",
   "patches": [
+    {
+      "name": "Add notification shortcut",
+      "description": "Adds a notification shortcut button above quick write in the post list.",
+      "use": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
     {
       "name": "Bypass getText",
       "description": "Bypasses the integrity check for getText.",
@@ -76,7 +90,7 @@
     {
       "name": "Disable update check",
       "description": "Disables the app's update check.",
-      "use": false,
+      "use": true,
       "dependencies": [],
       "compatiblePackages": {
         "com.dcinside.app.android": [
