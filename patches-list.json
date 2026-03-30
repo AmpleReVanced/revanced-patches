@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-dev.7",
+  "version": "1.0.0-dev.8",
   "patches": [
     {
       "name": "Add notification shortcut",
@@ -21,6 +21,20 @@
       "use": true,
       "dependencies": [
         "BytecodePatch"
+      ],
+      "compatiblePackages": {
+        "com.dcinside.app.android": [
+          "5.2.7"
+        ]
+      },
+      "options": []
+    },
+    {
+      "name": "Change package name",
+      "description": "Appends \".revanced\" to the package name by default. For DCinside only",
+      "use": false,
+      "dependencies": [
+        "ResourcePatch"
       ],
       "compatiblePackages": {
         "com.dcinside.app.android": [
@@ -129,20 +143,6 @@
       "use": true,
       "dependencies": [
         "BytecodePatch"
-      ],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.7"
-        ]
-      },
-      "options": []
-    },
-    {
-      "name": "Update Provider Patch",
-      "description": "It allows you to install the clone app just like the original.",
-      "use": false,
-      "dependencies": [
-        "ResourcePatch"
       ],
       "compatiblePackages": {
         "com.dcinside.app.android": [
