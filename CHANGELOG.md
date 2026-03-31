@@ -1,3 +1,9 @@
+# [1.0.0-dev.8](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-03-31)
+
+### Features
+
+* **dcinside:** refine ChangePackageNamePatch to modify DCinside package name ([312dea2](https://github.com/AmpleReVanced/revanced-patches/commit/312dea2aad0e8323dd65b943c46a03feb2d1b9b3))
+
 # [1.0.0-dev.8](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.0-dev.7...v1.0.0-dev.8) (2026-03-30)
 
 ### Features
