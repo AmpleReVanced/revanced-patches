@@ -1,24 +1,37 @@
 {
-  "version": "1.0.0-dev.22",
+  "version": "1.0.0-dev.23",
   "patches": [
     {
       "name": "Add notification shortcut",
       "description": "Adds a notification shortcut button above quick write in the post list.",
-      "use": true,
+      "default": true,
       "dependencies": [
         "BytecodePatch"
       ],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Add settings",
       "description": "Adds a Morphe settings entry to the DCInside settings screen.",
-      "use": true,
+      "default": true,
       "dependencies": [
         "BytecodePatch",
         "ResourcePatch",
@@ -26,53 +39,105 @@
         "ResourcePatch",
         "BytecodePatch"
       ],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Add settings resources",
       "description": "Adds Morphe settings resources to the app.",
-      "use": true,
+      "default": true,
       "dependencies": [],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Bypass getText",
       "description": "Bypasses the integrity check for getText.",
-      "use": true,
+      "default": true,
       "dependencies": [
         "BytecodePatch"
       ],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Change package name",
       "description": "Appends \".revanced\" to the package name by default. For DCinside only",
-      "use": false,
+      "default": false,
       "dependencies": [
         "ResourcePatch",
         "BytecodePatch",
         "BytecodePatch"
       ],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": [
         {
           "key": "packageName",
@@ -108,15 +173,28 @@
     {
       "name": "Custom branding",
       "description": "Customize app branding (name and icon)",
-      "use": false,
+      "default": false,
       "dependencies": [
         "ResourcePatch"
       ],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": [
         {
           "key": "customName",
@@ -144,45 +222,84 @@
     {
       "name": "Dimens Patch",
       "description": "reassigns ad_minimum_height to 0dp to remove ads from the app.",
-      "use": true,
+      "default": true,
       "dependencies": [
         "BytecodePatch"
       ],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Disable Comment Ad",
       "description": "Disables the comment ad in the app.",
-      "use": true,
+      "default": true,
       "dependencies": [],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Disable Image Ad",
       "description": "Disables the image ad in the app.",
-      "use": true,
+      "default": true,
       "dependencies": [],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Disable Sentry telemetry",
       "description": "Disables Sentry telemetry. See https://sentry.io/for/android/ for more information.",
-      "use": false,
+      "default": false,
       "dependencies": [],
       "compatiblePackages": null,
       "options": []
@@ -190,75 +307,153 @@
     {
       "name": "Disable ad controller",
       "description": "Disables the ad controller that manages ads in the app.",
-      "use": true,
+      "default": true,
       "dependencies": [],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Disable update check",
       "description": "Disables the app's update check.",
-      "use": true,
+      "default": true,
       "dependencies": [],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Enable OneStore feature",
       "description": "Enables the OneStore feature in DC Inside app.",
-      "use": true,
+      "default": true,
       "dependencies": [],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Hide Main Ad",
       "description": "Hides the main ad in the app.",
-      "use": true,
+      "default": true,
       "dependencies": [],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Register settings activity",
       "description": "Registers the Morphe settings activity in the app manifest.",
-      "use": true,
+      "default": true,
       "dependencies": [],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     },
     {
       "name": "Spoof Signature",
       "description": "Spoofs the app signature to bypass integrity checks.",
-      "use": true,
+      "default": true,
       "dependencies": [
         "BytecodePatch"
       ],
-      "compatiblePackages": {
-        "com.dcinside.app.android": [
-          "5.2.8"
-        ]
-      },
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.2.8",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
       "options": []
     }
   ]
