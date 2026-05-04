@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0-dev.25",
+  "version": "1.0.0-dev.26",
   "patches": [
     {
       "name": "Add notification shortcut",
@@ -18,7 +18,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -49,7 +49,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -74,7 +74,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -101,7 +101,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -130,7 +130,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -187,7 +187,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -236,7 +236,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -261,7 +261,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -288,7 +288,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -313,7 +313,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -346,7 +346,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -371,7 +371,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -396,7 +396,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -423,7 +423,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -448,7 +448,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -473,7 +473,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -500,7 +500,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.8",
+              "version": "5.2.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null

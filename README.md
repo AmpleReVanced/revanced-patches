@@ -4,15 +4,48 @@
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
+> **[v1.0.0-dev.26](https://github.com/AmpleReVanced/revanced-patches/releases/tag/v1.0.0-dev.26)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;18 patches total
 
-<!-- Do not modify this section by hand. The patch list is generated when release.yml creates a new release.
+<details open>
+<summary>📦 dcinside&nbsp;&nbsp;•&nbsp;&nbsp;17 patches</summary>
+<br>
 
-     If you wish for the patches list to be collapsed, then remove the word 'EXPANDED' from the comment tag above.
+**🎯 Supported versions:**
 
-     If you wish to manually keep this list updated then remove the PATCHES_START and PATCHES_END
-     comment blocks entirely. -->
+| 5.2.9 |
+| :---: |
 
-#### A list of patches will be automatically shown here after a patches release is created.
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Add notification shortcut](#add-notification-shortcut) | Adds a notification shortcut button above quick write in the post list. |  |
+| [Add settings](#add-settings) | Adds a Morphe settings entry to the DCInside settings screen. |  |
+| [Add settings resources](#add-settings-resources) | Adds Morphe settings resources to the app. |  |
+| [Bypass getText](#bypass-gettext) | Bypasses the integrity check for getText. |  |
+| [Change package name](#change-package-name) | Appends ".revanced" to the package name by default. For DCinside only | • Package name<br>• Update permissions<br>• Update providers |
+| [Custom branding](#custom-branding) | Customize app branding (name and icon) | • Custom app name<br>• Custom app icon |
+| [Dimens Patch](#dimens-patch) | reassigns ad_minimum_height to 0dp to remove ads from the app. |  |
+| [Disable Comment Ad](#disable-comment-ad) | Disables the comment ad in the app. |  |
+| [Disable DCCon loading](#disable-dccon-loading) | Adds settings to block DCCon image loading in posts and replies. |  |
+| [Disable Image Ad](#disable-image-ad) | Disables the image ad in the app. |  |
+| [Disable ad controller](#disable-ad-controller) | Disables the ad controller that manages ads in the app. |  |
+| [Disable update check](#disable-update-check) | Disables the app's update check. |  |
+| [Enable OneStore feature](#enable-onestore-feature) | Enables the OneStore feature in DC Inside app. |  |
+| [Hide DC official notices](#hide-dc-official-notices) | Hides official DCInside operator notices from gallery notice lists. |  |
+| [Hide Main Ad](#hide-main-ad) | Hides the main ad in the app. |  |
+| [Register settings activity](#register-settings-activity) | Registers the Morphe settings activity in the app manifest. |  |
+| [Spoof Signature](#spoof-signature) | Spoofs the app signature to bypass integrity checks. |  |
+
+</details>
+
+<details open>
+<summary>🌐 Universal&nbsp;&nbsp;•&nbsp;&nbsp;1 patch</summary>
+<br>
+
+| 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
+|----------|----------------|-----------|
+| [Disable Sentry telemetry](#disable-sentry-telemetry) | Disables Sentry telemetry. See https://sentry.io/for/android/ for more information. |  |
+
+</details>
 
 <!-- PATCHES_END -->
 
