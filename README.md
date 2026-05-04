@@ -4,7 +4,7 @@
 ## 🩹 Patches list
 
 <!-- PATCHES_START EXPANDED -->
-> **[v1.0.0-dev.26](https://github.com/AmpleReVanced/revanced-patches/releases/tag/v1.0.0-dev.26)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;18 patches total
+> **[v1.0.0-dev.27](https://github.com/AmpleReVanced/revanced-patches/releases/tag/v1.0.0-dev.27)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;18 patches total
 
 <details open>
 <summary>📦 dcinside&nbsp;&nbsp;•&nbsp;&nbsp;17 patches</summary>
