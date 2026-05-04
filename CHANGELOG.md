@@ -1,3 +1,8 @@
+# [1.0.0-dev.28](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.0-dev.27...v1.0.0-dev.28) (2026-05-04)
+
+### Bug Fixes
+
+
 # [1.0.0-dev.27](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.0-dev.26...v1.0.0-dev.27) (2026-05-04)
 
 ### Bug Fixes
