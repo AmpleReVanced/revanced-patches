@@ -1,3 +1,8 @@
+# [1.0.0-dev.32](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.0-dev.31...v1.0.0-dev.32) (2026-05-06)
+
+### Bug Fixes
+
+
 # [1.0.0-dev.31](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.0-dev.30...v1.0.0-dev.31) (2026-05-06)
 
 ### Bug Fixes
