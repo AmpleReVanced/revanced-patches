@@ -1,3 +1,16 @@
+# [1.1.0](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.1...v1.1.0) (2026-06-13)
+
+### Bug Fixes
+
+* **dcinside:** use label-aware DCCon bytecode injections ([16dc51f](https://github.com/AmpleReVanced/revanced-patches/commit/16dc51fd981e7dd9e1aceba257c577f880e23eca))
+
+### Features
+
+* **all:** add sharedUserId Patch ([8b09daa](https://github.com/AmpleReVanced/revanced-patches/commit/8b09daa2ba0df47f6787b6db0eb7f5b337273551))
+* **dcinside:** add big DCCon size rendering setting ([e38fdc5](https://github.com/AmpleReVanced/revanced-patches/commit/e38fdc58bc47e002bac9128be78fffdc2a0cd8ac))
+* **dcinside:** add home component hiding options ([91cf697](https://github.com/AmpleReVanced/revanced-patches/commit/91cf69769484119426df6dae67db658b9f15073c))
+* **flexcil:** add unlock premium feature patch ([e07112d](https://github.com/AmpleReVanced/revanced-patches/commit/e07112d9f295e0eb311b3b719ce1f53478b519f7))
+
 # [1.1.0-dev.15](https://github.com/AmpleReVanced/revanced-patches/compare/v1.1.0-dev.14...v1.1.0-dev.15) (2026-06-13)
 
 ### Features
