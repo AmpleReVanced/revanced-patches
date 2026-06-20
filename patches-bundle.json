@@ -1,7 +1,7 @@
 {
-  "created_at": "2026-06-19T16:12:11",
-  "description": "# [1.2.0-dev.5](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.4...v1.2.0-dev.5) (2026-06-19)\n\n### Bug Fixes\n\n\n### Features\n\n* **dcinside:** hide mini gallery cover image ([4d63d1d](https://github.com/AmpleReVanced/revanced-patches/commit/4d63d1d5508aa325aec7a2cb8b35f16ca629cb40))",
-  "download_url": "https://github.com/AmpleReVanced/revanced-patches/releases/download/v1.2.0-dev.5/patches-1.2.0-dev.5.mpp",
+  "created_at": "2026-06-20T05:10:55",
+  "description": "# [1.2.0-dev.6](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.5...v1.2.0-dev.6) (2026-06-20)\n\n### Bug Fixes\n\n\n### Features\n\n",
+  "download_url": "https://github.com/AmpleReVanced/revanced-patches/releases/download/v1.2.0-dev.6/patches-1.2.0-dev.6.mpp",
   "signature_download_url": "",
-  "version": "1.2.0-dev.5"
+  "version": "1.2.0-dev.6"
 }
