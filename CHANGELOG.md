@@ -1,3 +1,9 @@
+# [1.2.0-dev.16](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.15...v1.2.0-dev.16) (2026-07-22)
+
+
+### Performance Improvements
+
+
 # [1.2.0-dev.15](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.14...v1.2.0-dev.15) (2026-07-22)
 
 
