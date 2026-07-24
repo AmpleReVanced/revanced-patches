@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0-dev.18",
+  "version": "1.2.0-dev.19",
   "patches": [
     {
       "name": "Add Packet Handler",
@@ -1902,6 +1902,31 @@
       "options": []
     },
     {
+      "name": "Remove Catch ads",
+      "description": "Removes the ads inserted between clips in the Catch feed by reporting no ad slots.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Remove More tab ad",
       "description": "Removes the ad from the More tab.",
       "default": true,
@@ -2012,6 +2037,31 @@
     {
       "name": "Remove banner ads",
       "description": "Removes the VOD companion and search banner ads.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove exit dialog ad",
+      "description": "Removes the ad area shown in the app-exit confirmation dialog, keeping the dialog itself.",
       "default": true,
       "dependencies": [],
       "compatiblePackages": [
