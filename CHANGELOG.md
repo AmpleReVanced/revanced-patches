@@ -1,3 +1,165 @@
+# [1.2.0-dev.20](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.19...v1.2.0-dev.20) (2026-07-24)
+
+
+### Features
+
+* **dcinside:** show author identifier in posts and post lists ([2f38791](https://github.com/AmpleReVanced/revanced-patches/commit/2f38791fa4d2287f98408de1f61182c2f952b7c0))
+* **dcinside:** show author identifier in recently viewed posts ([5caa2e1](https://github.com/AmpleReVanced/revanced-patches/commit/5caa2e1fcb4770417999a14be3b3a25efe7873b4))
+
+# [1.2.0-dev.19](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.18...v1.2.0-dev.19) (2026-07-24)
+
+
+### Features
+
+* **soop:** remove Catch feed ads ([de90288](https://github.com/AmpleReVanced/revanced-patches/commit/de902880d4f9562c57ed1df337c9327868b517fc))
+* **soop:** remove exit dialog ad ([b6fdac3](https://github.com/AmpleReVanced/revanced-patches/commit/b6fdac3a5f421cedab2e5c78d269357af279c661))
+
+# [1.2.0-dev.18](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.17...v1.2.0-dev.18) (2026-07-24)
+
+
+### Features
+
+* **soop:** add ad-removal patches ([9983819](https://github.com/AmpleReVanced/revanced-patches/commit/99838193a544573cff447e88df2025532e1707cf))
+
+# [1.2.0-dev.17](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.16...v1.2.0-dev.17) (2026-07-23)
+
+
+### Features
+
+* **dcinside:** update dcinside patches for version 5.3.0 ([c56c131](https://github.com/AmpleReVanced/revanced-patches/commit/c56c13194cb09571b6efbe92c0c758be1817bb0d))
+
+# [1.2.0-dev.16](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.15...v1.2.0-dev.16) (2026-07-22)
+
+
+### Performance Improvements
+
+
+# [1.2.0-dev.15](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.14...v1.2.0-dev.15) (2026-07-22)
+
+
+### Bug Fixes
+
+* **soop:** bind P2P config getter to the setter's value register ([cddb3a9](https://github.com/AmpleReVanced/revanced-patches/commit/cddb3a919edd24bb92afd06c2d603ecc32304bba))
+
+
+### Features
+
+* **flexcil:** add Bypass login patch ([698ac57](https://github.com/AmpleReVanced/revanced-patches/commit/698ac57ba1e6f918fb4050da213a8c2bf845089c))
+
+# [1.2.0-dev.14](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.13...v1.2.0-dev.14) (2026-07-22)
+
+
+### Bug Fixes
+
+* **flexcil:** bind premium gate polarity to the returned value ([dab48b3](https://github.com/AmpleReVanced/revanced-patches/commit/dab48b325efecc34b13e06e62cccb1204531628d))
+
+# [1.2.0-dev.13](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.12...v1.2.0-dev.13) (2026-07-22)
+
+
+### Bug Fixes
+
+* **flexcil:** unlock all premium gates in Unlock Premium features ([e5e83b5](https://github.com/AmpleReVanced/revanced-patches/commit/e5e83b51e28fe585a8cb673f6057529fc623e233))
+
+
+### Features
+
+* **flexcil:** update flexcil patches for version 1.4.4.9 ([86b96a1](https://github.com/AmpleReVanced/revanced-patches/commit/86b96a14ca87b40fe47e5aaa67936964dc3f13e4))
+
+# [1.2.0-dev.12](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.11...v1.2.0-dev.12) (2026-07-22)
+
+
+### Features
+
+* **soop:** make native P2P disable resilient across app versions ([91306fe](https://github.com/AmpleReVanced/revanced-patches/commit/91306fe2bd60bcc44ccc279bf0dcd5390e59becd))
+* **soop:** update soop patches for version 8.28.3 ([a7dbfeb](https://github.com/AmpleReVanced/revanced-patches/commit/a7dbfeb0890e97f3d562c93a4e23743909855c88))
+
+# [1.2.0-dev.11](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.10...v1.2.0-dev.11) (2026-07-22)
+
+
+### Features
+
+
+# [1.2.0-dev.10](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.9...v1.2.0-dev.10) (2026-07-15)
+
+
+### Bug Fixes
+
+
+
+### Features
+
+
+# [1.2.0-dev.9](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.8...v1.2.0-dev.9) (2026-07-06)
+
+
+### Features
+
+
+# [1.2.0-dev.8](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.7...v1.2.0-dev.8) (2026-06-27)
+
+
+### Bug Fixes
+
+* **settings:** respect host app theme in Morphe settings ([cc72810](https://github.com/AmpleReVanced/revanced-patches/commit/cc72810445f29129580e04988b7cb021c2c06a09))
+* **settings:** resync system bars for preference dialogs ([7de7693](https://github.com/AmpleReVanced/revanced-patches/commit/7de7693a36686b2610d0ca5936b70743ef24d041))
+* **settings:** suppress custom preference lint warnings ([31a80fe](https://github.com/AmpleReVanced/revanced-patches/commit/31a80fe5229d6e8cc586f325c08b2506431b643c))
+* use app-specific locales for string checks ([e0343f4](https://github.com/AmpleReVanced/revanced-patches/commit/e0343f4786509b5ce9750084e52cf5625202532f))
+
+
+### Features
+
+* **dcinside:** update dcinside patches for version 5.2.17 ([425a1fe](https://github.com/AmpleReVanced/revanced-patches/commit/425a1fe612d61229fad0b555d4f7531c56103e51))
+* **settings:** port Piko-derived preference UI ([17c1ac0](https://github.com/AmpleReVanced/revanced-patches/commit/17c1ac0440eca58db1c9cdb2470320caf4eac29f))
+
+# [1.2.0-dev.7](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.6...v1.2.0-dev.7) (2026-06-20)
+
+### Features
+
+* **dcinside:** restore legacy post icons ([bf61958](https://github.com/AmpleReVanced/revanced-patches/commit/bf619581f646e3d97557c87bb5fb6c6cc671c19f))
+
+# [1.2.0-dev.6](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.5...v1.2.0-dev.6) (2026-06-20)
+
+### Bug Fixes
+
+
+### Features
+
+
+# [1.2.0-dev.5](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.4...v1.2.0-dev.5) (2026-06-19)
+
+### Bug Fixes
+
+
+### Features
+
+* **dcinside:** hide mini gallery cover image ([4d63d1d](https://github.com/AmpleReVanced/revanced-patches/commit/4d63d1d5508aa325aec7a2cb8b35f16ca629cb40))
+
+# [1.2.0-dev.4](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.3...v1.2.0-dev.4) (2026-06-19)
+
+### Features
+
+* **dcinside:** update dcinside patches for version 5.2.15 ([9f0230c](https://github.com/AmpleReVanced/revanced-patches/commit/9f0230c5ad605c5659e433b315398a6f5b4bd8ae))
+
+# [1.2.0-dev.3](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.2...v1.2.0-dev.3) (2026-06-19)
+
+### Bug Fixes
+
+
+### Features
+
+* add project support section ([51fd340](https://github.com/AmpleReVanced/revanced-patches/commit/51fd3405f70f228347b8a5a91cf266fe1f26546f))
+
+# [1.2.0-dev.2](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0-dev.1...v1.2.0-dev.2) (2026-06-13)
+
+### Features
+
+* **soop:** add DisableP2P Patch to disable griding ([5783410](https://github.com/AmpleReVanced/revanced-patches/commit/5783410761e0d571e8575d673a64ae03495343be))
+
+# [1.2.0-dev.1](https://github.com/AmpleReVanced/revanced-patches/compare/v1.1.0...v1.2.0-dev.1) (2026-06-13)
+
+### Features
+
+
 # [1.1.0](https://github.com/AmpleReVanced/revanced-patches/compare/v1.0.1...v1.1.0) (2026-06-13)
 
 ### Bug Fixes

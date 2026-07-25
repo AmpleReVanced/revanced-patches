@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.2.0-dev.20",
   "patches": [
     {
       "name": "Add notification shortcut",
@@ -18,7 +18,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -49,7 +49,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -74,7 +74,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -119,7 +119,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -156,7 +156,32 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Bypass login",
+      "description": "Skips the mandatory account sign-in on launch and opens the app directly.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "com.flexcil.flexcilnote",
+          "name": "Flexcil",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#0096FA",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.4.4.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -185,7 +210,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -242,7 +267,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -291,7 +316,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -316,7 +341,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -343,7 +368,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -368,7 +393,34 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable P2P",
+      "description": "Disables SOOP peer-assisted grid streaming.",
+      "default": true,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -401,7 +453,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -426,7 +478,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -451,7 +503,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -478,7 +530,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -503,7 +555,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -530,7 +582,34 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Hide mini gallery cover image",
+      "description": "Adds a setting to hide the mini gallery cover image above post lists.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -555,7 +634,232 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Catch ads",
+      "description": "Removes the ads inserted between clips in the Catch feed by reporting no ad slots.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove VOD ads",
+      "description": "Removes VOD pre-roll ads by reporting every stream as QuickView Plus to the player's own ad-skip check.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove banner ads",
+      "description": "Removes the VOD companion and search banner ads.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove exit dialog ad",
+      "description": "Removes the ad area shown in the app-exit confirmation dialog, keeping the dialog itself.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove intro ads",
+      "description": "Removes the image, video and cinema intro ad banners shown on launch.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove list banner ads",
+      "description": "Removes the native banner ads under the live player and in feeds by stopping their ad request, so no banner is fetched or shown.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove live ads",
+      "description": "Removes the live pre-roll ad by routing every ad decision into the app's own no-video path so the stream starts immediately.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove live banner ads",
+      "description": "Removes the banner ads shown under the live player by stopping their driver from attaching the banner fragments.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove main board ads",
+      "description": "Removes the native \"main board\" banner ad shown in feeds and under the live player.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.28.3",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -582,7 +886,64 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Restore old post icons",
+      "description": "Adds a setting to restore DCInside 4.7.x post list and read footer icons.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch",
+        "ResourcePatch",
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.3.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Show author identifier",
+      "description": "Adds options to show the author identifier next to the nickname in posts, post lists, and the recently-viewed posts list. The recently-viewed list only shows it for posts opened after this patch is installed.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch",
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -609,7 +970,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.2.9",
+              "version": "5.3.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -634,7 +995,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.4.3.30",
+              "version": "1.4.4.9",
               "isExperimental": false,
               "minSdk": null,
               "description": null
