@@ -1,5 +1,5 @@
 {
-  "version": "1.3.0-dev.1",
+  "version": "1.3.0-dev.2",
   "patches": [
     {
       "name": "Add notification shortcut",
@@ -933,7 +933,7 @@
     },
     {
       "name": "Show author identifier",
-      "description": "Adds options to show the author identifier next to the nickname in posts, post lists, and the recently-viewed posts list. The recently-viewed list only shows it for posts opened after this patch is installed.",
+      "description": "Adds options to show the author identifier next to the nickname in posts, post lists, comments, and the recently-viewed posts list. The recently-viewed list only shows it for posts opened after this patch is installed.",
       "default": true,
       "dependencies": [
         "BytecodePatch",
