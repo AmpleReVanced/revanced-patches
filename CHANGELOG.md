@@ -1,3 +1,13 @@
+# [1.3.0-dev.9](https://github.com/AmpleReVanced/revanced-patches/compare/v1.3.0-dev.8...v1.3.0-dev.9) (2026-08-07)
+
+
+### Bug Fixes
+
+
+
+### Features
+
+
 # [1.3.0-dev.8](https://github.com/AmpleReVanced/revanced-patches/compare/v1.3.0-dev.7...v1.3.0-dev.8) (2026-08-07)
 
 
