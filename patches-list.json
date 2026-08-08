@@ -1,5 +1,5 @@
 {
-  "version": "1.2.0",
+  "version": "1.3.0-dev.11",
   "patches": [
     {
       "name": "Add notification shortcut",
@@ -18,7 +18,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -49,7 +49,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -74,7 +74,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -119,7 +119,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -156,7 +156,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -180,6 +180,18 @@
           "appIconColor": "#0096FA",
           "signatures": null,
           "targets": [
+            {
+              "version": "1.4.4.12",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.4.4.10",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "1.4.4.9",
               "isExperimental": false,
@@ -210,7 +222,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -267,7 +279,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -316,7 +328,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -341,7 +353,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -368,7 +380,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -393,7 +405,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -420,7 +432,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -453,7 +465,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -478,7 +490,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -503,7 +515,34 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Filter recently viewed posts by gallery",
+      "description": "Adds a gallery filter below the recently viewed posts filters, which narrows the list down to the posts of a single gallery.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -530,7 +569,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -555,7 +594,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -582,7 +621,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -609,7 +648,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -634,7 +673,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -659,7 +698,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -684,7 +723,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -709,7 +748,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -734,7 +773,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -759,7 +798,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -784,7 +823,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -809,7 +848,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -834,7 +873,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -859,7 +898,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "8.28.3",
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -886,7 +925,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -915,7 +954,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -927,7 +966,7 @@
     },
     {
       "name": "Show author identifier",
-      "description": "Adds options to show the author identifier next to the nickname in posts, post lists, and the recently-viewed posts list. The recently-viewed list only shows it for posts opened after this patch is installed.",
+      "description": "Adds options to show the author identifier next to the nickname in posts, post lists, comments, and the recently-viewed posts list. The recently-viewed list only shows it for posts opened after this patch is installed.",
       "default": true,
       "dependencies": [
         "BytecodePatch",
@@ -943,7 +982,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -970,7 +1009,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.0",
+              "version": "5.3.2",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -994,6 +1033,18 @@
           "appIconColor": "#0096FA",
           "signatures": null,
           "targets": [
+            {
+              "version": "1.4.4.12",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.4.4.10",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "1.4.4.9",
               "isExperimental": false,
