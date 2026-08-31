@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0-dev.17",
+  "version": "1.4.0-dev.18",
   "patches": [
     {
       "name": "Add Packet Handler",
@@ -638,6 +638,12 @@
           "appIconColor": "#0096FA",
           "signatures": null,
           "targets": [
+            {
+              "version": "1.5.0.9",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "1.5.0.8",
               "isExperimental": false,
@@ -3243,6 +3249,12 @@
           "appIconColor": "#0096FA",
           "signatures": null,
           "targets": [
+            {
+              "version": "1.5.0.9",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "1.5.0.8",
               "isExperimental": false,
