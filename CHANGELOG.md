@@ -1,3 +1,153 @@
+# [1.4.0-dev.20](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.19...v1.4.0-dev.20) (2026-08-31)
+
+
+### Bug Fixes
+
+
+# [1.4.0-dev.19](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.18...v1.4.0-dev.19) (2026-08-31)
+
+
+### Bug Fixes
+
+
+# [1.4.0-dev.18](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.17...v1.4.0-dev.18) (2026-08-31)
+
+
+### Features
+
+* **flexcil:** support version `1.5.0.9` ([9ac4227](https://github.com/AmpleReVanced/revanced-patches/commit/9ac4227df8df2f47b61f105b032701697521037e))
+
+# [1.4.0-dev.17](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.16...v1.4.0-dev.17) (2026-08-31)
+
+
+### Features
+
+* **dcinside:** support version `5.3.4` ([9e32e72](https://github.com/AmpleReVanced/revanced-patches/commit/9e32e72c224950cbdcbff690c43ae5b337759ec3))
+
+# [1.4.0-dev.16](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.15...v1.4.0-dev.16) (2026-08-30)
+
+
+### Bug Fixes
+
+
+
+### Features
+
+
+# [1.4.0-dev.15](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.14...v1.4.0-dev.15) (2026-08-27)
+
+
+### Features
+
+* **flexcil:** support version `1.5.0.8` ([2d74769](https://github.com/AmpleReVanced/revanced-patches/commit/2d7476938cc2adf2141b5ff1a322a4504c54081b))
+* **soop:** support version `8.29.3` ([848695f](https://github.com/AmpleReVanced/revanced-patches/commit/848695f07bc8662217992a28a7882b1ae0049df7))
+
+# [1.4.0-dev.14](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.13...v1.4.0-dev.14) (2026-08-27)
+
+
+### Features
+
+
+# [1.4.0-dev.13](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.12...v1.4.0-dev.13) (2026-08-24)
+
+
+### Features
+
+* **samsung-keyboard:** restore clipboard and GIF on non-One UI ROMs ([41d2db3](https://github.com/AmpleReVanced/revanced-patches/commit/41d2db3ae5208c89493521d73200719672d25da9))
+
+# [1.4.0-dev.12](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.11...v1.4.0-dev.12) (2026-08-22)
+
+
+### Bug Fixes
+
+
+
+### Features
+
+
+# [1.4.0-dev.11](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.10...v1.4.0-dev.11) (2026-08-16)
+
+
+### Bug Fixes
+
+* **samsung-keyboard:** restore keyboard preview in size settings ([dc4be94](https://github.com/AmpleReVanced/revanced-patches/commit/dc4be947ec14b306c3287636ae8b502369dd6d8b))
+
+# [1.4.0-dev.10](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.9...v1.4.0-dev.10) (2026-08-16)
+
+
+### Bug Fixes
+
+* **dcinside:** prevent crash when hiding search result page indicators ([744ae6c](https://github.com/AmpleReVanced/revanced-patches/commit/744ae6c02e20fd6ff6d729239b8f30f53e247d55))
+
+# [1.4.0-dev.9](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.8...v1.4.0-dev.9) (2026-08-16)
+
+
+### Bug Fixes
+
+* **samsung-keyboard:** avoid caching system-managed IME settings ([d9659ef](https://github.com/AmpleReVanced/revanced-patches/commit/d9659efbe78a078abbb5c03c265aaafb49bc3d9a))
+* **samsung-keyboard:** bundle Quram GIF encoder library ([f829bbb](https://github.com/AmpleReVanced/revanced-patches/commit/f829bbbba9a0b0b9971c21806285af501b1ff9ca))
+* **samsung-keyboard:** match navigation bar color with keyboard ([6d346fe](https://github.com/AmpleReVanced/revanced-patches/commit/6d346fe8780368592bf85f1104c6f6b633826d6d))
+
+# [1.4.0-dev.8](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.7...v1.4.0-dev.8) (2026-08-16)
+
+
+### Bug Fixes
+
+* **samsung-keyboard:** apply situation volume to key sounds ([c883844](https://github.com/AmpleReVanced/revanced-patches/commit/c883844f857bcef032d10c085d94b0f7afbdfbcf))
+* **samsung-keyboard:** preserve activity transition animations ([2c7b5da](https://github.com/AmpleReVanced/revanced-patches/commit/2c7b5dadbe802e1a55108416ae0e388ffd82edf9))
+
+
+### Features
+
+* **samsung-keyboard:** map Samsung haptics to Android effects ([bc35095](https://github.com/AmpleReVanced/revanced-patches/commit/bc35095588fec47dc5a5ae7b8ac182d5b6446459))
+
+# [1.4.0-dev.7](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.6...v1.4.0-dev.7) (2026-08-16)
+
+
+### Features
+
+* **samsung-keyboard:** add support for non-One UI ROMs ([45fb3e6](https://github.com/AmpleReVanced/revanced-patches/commit/45fb3e67bd7b57812d8180515cdfb86f1614bffd))
+
+# [1.4.0-dev.6](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.5...v1.4.0-dev.6) (2026-08-15)
+
+
+### Features
+
+* **dcinside:** add gallery watch mode ([77f2208](https://github.com/AmpleReVanced/revanced-patches/commit/77f2208e123774a60ee81c4c3be79feaaf708b3d))
+* **dcinside:** add Hide post list page indicators patch ([afeba91](https://github.com/AmpleReVanced/revanced-patches/commit/afeba91b2753fd3dbc5e0f887ba6f7a846dd58e7))
+
+# [1.4.0-dev.5](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.4...v1.4.0-dev.5) (2026-08-14)
+
+
+### Features
+
+
+# [1.4.0-dev.4](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.3...v1.4.0-dev.4) (2026-08-10)
+
+
+### Features
+
+
+# [1.4.0-dev.3](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.2...v1.4.0-dev.3) (2026-08-10)
+
+
+### Features
+
+
+# [1.4.0-dev.2](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.1...v1.4.0-dev.2) (2026-08-10)
+
+
+### Features
+
+* **shared:** let patches opt in to replacing existing string resources ([5d1285e](https://github.com/AmpleReVanced/revanced-patches/commit/5d1285e16b4eeeb9639f5cbc110ada449827bc67))
+
+# [1.4.0-dev.1](https://github.com/AmpleReVanced/revanced-patches/compare/v1.3.0...v1.4.0-dev.1) (2026-08-09)
+
+
+### Features
+
+* **shared:** also disable the Sentry NDK integration and its scope sync ([1025cea](https://github.com/AmpleReVanced/revanced-patches/commit/1025ceaaf4147173fc7a39cb4c49face70ea5ddc))
+
 # [1.3.0](https://github.com/AmpleReVanced/revanced-patches/compare/v1.2.0...v1.3.0) (2026-08-08)
 
 
