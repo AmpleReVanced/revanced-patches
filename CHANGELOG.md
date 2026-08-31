@@ -1,3 +1,9 @@
+# [1.4.0-dev.20](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.19...v1.4.0-dev.20) (2026-08-31)
+
+
+### Bug Fixes
+
+
 # [1.4.0-dev.19](https://github.com/AmpleReVanced/revanced-patches/compare/v1.4.0-dev.18...v1.4.0-dev.19) (2026-08-31)
 
 
