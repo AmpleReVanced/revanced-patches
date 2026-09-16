@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0-dev.9",
+  "version": "1.5.0-dev.10",
   "patches": [
     {
       "name": "Add Packet Handler",
@@ -21,7 +21,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -48,7 +48,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -158,7 +158,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -191,7 +191,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -273,7 +273,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -302,7 +302,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -329,7 +329,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -358,7 +358,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -387,7 +387,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -417,7 +417,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -446,7 +446,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -473,7 +473,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -503,7 +503,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -533,7 +533,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -545,7 +545,7 @@
     },
     {
       "name": "Bypass Moat check",
-      "description": "Add a setting to bypass the KakaoPay Moat integrity check. It stops the native scan from running, so the tamper/root/hook verdict is never computed or reported and KakaoPay is not force-closed. Payments on a modified build are still risky.",
+      "description": "Adds a setting to prevent KakaoPay Moat initialization, policy and pattern updates, scans, detector logging, and force-off reports while returning benign integrity results. Payments on a modified build are still risky.",
       "default": true,
       "dependencies": [
         "BytecodePatch"
@@ -562,7 +562,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -616,7 +616,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -640,6 +640,18 @@
           "appIconColor": "#0096FA",
           "signatures": null,
           "targets": [
+            {
+              "version": "1.5.0.11",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.0.10",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "1.5.0.9",
               "isExperimental": false,
@@ -704,7 +716,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.4.3",
+              "version": "1.5.2",
               "isExperimental": true,
               "minSdk": null,
               "description": null
@@ -733,7 +745,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -822,7 +834,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -930,7 +942,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -969,7 +981,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1023,7 +1035,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1052,7 +1064,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1079,7 +1091,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1106,7 +1118,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1133,7 +1145,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1185,7 +1197,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1239,7 +1251,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1266,7 +1278,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1318,7 +1330,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1344,6 +1356,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -1378,7 +1396,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1405,7 +1423,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1434,7 +1452,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1463,7 +1481,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1498,7 +1516,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1525,7 +1543,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1552,7 +1570,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1604,7 +1622,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1633,7 +1651,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1685,7 +1703,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1714,7 +1732,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1766,7 +1784,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.4.3",
+              "version": "1.5.2",
               "isExperimental": true,
               "minSdk": null,
               "description": null
@@ -1793,6 +1811,12 @@
           "appIconColor": "#FEE500",
           "signatures": null,
           "targets": [
+            {
+              "version": "6.28.3",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "6.28.2",
               "isExperimental": true,
@@ -1826,6 +1850,12 @@
           "appIconColor": "#03C75A",
           "signatures": null,
           "targets": [
+            {
+              "version": "6.10.0.16",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "6.9.1.3",
               "isExperimental": true,
@@ -1885,7 +1915,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1941,7 +1971,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1968,7 +1998,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2026,7 +2056,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2107,7 +2137,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2136,7 +2166,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2247,7 +2277,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2274,7 +2304,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2303,7 +2333,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2332,7 +2362,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2394,7 +2424,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2421,7 +2451,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2445,6 +2475,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2479,7 +2515,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2506,7 +2542,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2535,7 +2571,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2559,6 +2595,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2591,6 +2633,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.29.3",
               "isExperimental": false,
               "minSdk": null,
@@ -2621,6 +2669,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2655,7 +2709,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2682,7 +2736,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2706,6 +2760,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2738,6 +2798,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.29.3",
               "isExperimental": false,
               "minSdk": null,
@@ -2768,6 +2834,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2800,6 +2872,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.29.3",
               "isExperimental": false,
               "minSdk": null,
@@ -2830,6 +2908,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2864,7 +2948,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2891,7 +2975,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2951,7 +3035,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3039,7 +3123,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3072,7 +3156,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3124,7 +3208,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3157,7 +3241,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3184,7 +3268,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3211,7 +3295,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3265,7 +3349,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3292,7 +3376,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3319,7 +3403,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3346,7 +3430,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3375,7 +3459,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3399,6 +3483,18 @@
           "appIconColor": "#0096FA",
           "signatures": null,
           "targets": [
+            {
+              "version": "1.5.0.11",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.0.10",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "1.5.0.9",
               "isExperimental": false,
@@ -3463,7 +3559,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.4.3",
+              "version": "1.5.2",
               "isExperimental": true,
               "minSdk": null,
               "description": null
@@ -3490,7 +3586,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "1.4.3",
+              "version": "1.5.2",
               "isExperimental": true,
               "minSdk": null,
               "description": null
@@ -3517,7 +3613,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.8.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
