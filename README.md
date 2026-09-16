@@ -4,7 +4,7 @@
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.5.0-dev.9](https://github.com/AmpleReVanced/revanced-patches/releases/tag/v1.5.0-dev.9)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;47 patches total
+> **[v1.5.0-dev.10](https://github.com/AmpleReVanced/revanced-patches/releases/tag/v1.5.0-dev.10)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;47 patches total
 
 <details>
 <summary>📦 dcinside&nbsp;&nbsp;•&nbsp;&nbsp;26 patches</summary>
@@ -52,8 +52,8 @@
 
 **🎯 Supported versions:**
 
-| 1.5.0.9 | 1.5.0.8 | 1.5.0.7 | 1.4.4.14 | 1.4.4.12 | 1.4.4.10 | 1.4.4.9 |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1.5.0.11 | 1.5.0.10 | 1.5.0.9 | 1.5.0.8 | 1.5.0.7 | 1.4.4.14 | 1.4.4.12 | 1.4.4.10 | 1.4.4.9 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -68,7 +68,7 @@
 
 **🎯 Supported versions:**
 
-| 🧪&nbsp;1.4.3 |
+| 🧪&nbsp;1.5.2 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -86,8 +86,8 @@
 
 **🎯 Supported versions:**
 
-| 8.29.3 | 8.28.5 |
-| :---: | :---: |
+| 8.30.1 | 8.29.3 | 8.28.5 |
+| :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -110,8 +110,8 @@
 
 **🎯 Supported versions:**
 
-| 🧪&nbsp;6.28.2 | 🧪&nbsp;6.28.1 |
-| :---: | :---: |
+| 🧪&nbsp;6.28.3 | 🧪&nbsp;6.28.2 | 🧪&nbsp;6.28.1 |
+| :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -125,8 +125,8 @@
 
 **🎯 Supported versions:**
 
-| 🧪&nbsp;6.9.1.3 |
-| :---: |
+| 🧪&nbsp;6.10.0.16 | 🧪&nbsp;6.9.1.3 |
+| :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|

@@ -1,3 +1,14 @@
+# [1.5.0-dev.10](https://github.com/AmpleReVanced/revanced-patches/compare/v1.5.0-dev.9...v1.5.0-dev.10) (2026-09-16)
+
+
+### Features
+
+* **flexcil:** support version `1.5.0.11` ([6deb3e3](https://github.com/AmpleReVanced/revanced-patches/commit/6deb3e360bd88918d4e12424333f30c55477948b))
+* **kakaomap:** support version `6.28.3` ([77c0bd3](https://github.com/AmpleReVanced/revanced-patches/commit/77c0bd3e8cace5cae27eb7885f7697e3c6e23b22))
+* **navermap:** support version `6.10.0.16` ([064755c](https://github.com/AmpleReVanced/revanced-patches/commit/064755c1da125219b36cd9e34f55ff4ae5631790))
+* **soop:** support version `8.30.1` ([0c8844a](https://github.com/AmpleReVanced/revanced-patches/commit/0c8844a71258cf50bf9cf74456874d05b16db6f6))
+* **starnote:** support version `1.5.2` ([f54e92d](https://github.com/AmpleReVanced/revanced-patches/commit/f54e92dfc53e72512faee5bfd8a87d4736fea376))
+
 # [1.5.0-dev.9](https://github.com/AmpleReVanced/revanced-patches/compare/v1.5.0-dev.8...v1.5.0-dev.9) (2026-09-14)
 
 
