@@ -1,5 +1,5 @@
 {
-  "version": "1.5.0-dev.14",
+  "version": "1.5.0-dev.15",
   "patches": [
     {
       "name": "Add Packet Handler",
@@ -1387,6 +1387,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.30.1",
               "isExperimental": false,
               "minSdk": null,
@@ -1841,6 +1847,12 @@
           "appIconColor": "#FEE500",
           "signatures": null,
           "targets": [
+            {
+              "version": "6.29.0",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "6.28.3",
               "isExperimental": true,
@@ -2506,6 +2518,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.30.1",
               "isExperimental": false,
               "minSdk": null,
@@ -2626,6 +2644,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.30.1",
               "isExperimental": false,
               "minSdk": null,
@@ -2663,6 +2687,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.30.1",
               "isExperimental": false,
               "minSdk": null,
@@ -2699,6 +2729,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.30.1",
               "isExperimental": false,
@@ -2791,6 +2827,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.30.1",
               "isExperimental": false,
               "minSdk": null,
@@ -2827,6 +2869,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.30.1",
               "isExperimental": false,
@@ -2865,6 +2913,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.30.1",
               "isExperimental": false,
               "minSdk": null,
@@ -2902,6 +2956,12 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.30.1",
               "isExperimental": false,
               "minSdk": null,
@@ -2938,6 +2998,12 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.30.1",
               "isExperimental": false,
