@@ -1,3 +1,9 @@
+# [1.5.0-dev.16](https://github.com/AmpleReVanced/revanced-patches/compare/v1.5.0-dev.15...v1.5.0-dev.16) (2026-09-25)
+
+
+### Bug Fixes
+
+
 # [1.5.0-dev.15](https://github.com/AmpleReVanced/revanced-patches/compare/v1.5.0-dev.14...v1.5.0-dev.15) (2026-09-23)
 
 
