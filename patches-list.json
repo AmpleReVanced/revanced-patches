@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0-dev.23",
   "patches": [
     {
       "name": "Add Packet Handler",
@@ -21,7 +21,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -48,7 +48,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -75,7 +75,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -106,7 +106,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -131,7 +131,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -158,7 +158,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -191,7 +191,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -236,7 +236,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -273,7 +273,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -287,7 +287,9 @@
       "name": "Allow Open Chat Managers To Block Members",
       "description": "Allows open chat room hosts and co-hosts to block regular members from their profiles.",
       "default": true,
-      "dependencies": [],
+      "dependencies": [
+        "BytecodePatch"
+      ],
       "compatiblePackages": [
         {
           "packageName": "com.kakao.talk",
@@ -300,7 +302,37 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Allow custom profile images",
+      "description": "Adds a photo picker and adjustable images to the custom profile editor.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch",
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.kakao.talk",
+          "name": "Kakao Talk",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FEE500",
+          "signatures": [
+            "2b06cc3d47782d7c497c07f17cb5f859cd6bbcb66829f3e67b96b7a44820d2ce"
+          ],
+          "targets": [
+            {
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -327,7 +359,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -356,7 +388,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -385,7 +417,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -400,8 +432,7 @@
       "description": "Adds the save option of the profile media viewer to the profile pictures and background images of other people.",
       "default": true,
       "dependencies": [
-        "BytecodePatch",
-        "ResourcePatch"
+        "BytecodePatch"
       ],
       "compatiblePackages": [
         {
@@ -415,7 +446,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -444,7 +475,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -471,7 +502,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -501,7 +532,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -531,7 +562,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -543,7 +574,7 @@
     },
     {
       "name": "Bypass Moat check",
-      "description": "Add a setting to bypass the KakaoPay Moat integrity check. It stops the native scan from running, so the tamper/root/hook verdict is never computed or reported and KakaoPay is not force-closed. Payments on a modified build are still risky.",
+      "description": "Adds a setting to prevent KakaoPay Moat initialization, network requests, scans, security information sharing, telemetry, and force-off reports while returning benign integrity results. Payments on a modified build are still risky.",
       "default": true,
       "dependencies": [
         "BytecodePatch"
@@ -560,7 +591,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -587,7 +618,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -614,7 +645,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -638,6 +669,24 @@
           "appIconColor": "#0096FA",
           "signatures": null,
           "targets": [
+            {
+              "version": "1.5.0.16",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.0.11",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.0.10",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "1.5.0.9",
               "isExperimental": false,
@@ -686,9 +735,42 @@
       "options": []
     },
     {
+      "name": "Bypass login",
+      "description": "Skips the mandatory account sign-in on launch and opens the app directly.",
+      "default": true,
+      "dependencies": [
+        "RawResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.onyx.galaxy.global.note",
+          "name": "StarNote",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D8AFF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.5.4",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.3",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Change model",
       "description": "Changes the device model to supporting subdevice features",
-      "default": true,
+      "default": false,
       "dependencies": [
         "BytecodePatch"
       ],
@@ -704,7 +786,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -712,7 +794,143 @@
           ]
         }
       ],
-      "options": []
+      "options": [
+        {
+          "key": "brand",
+          "title": "Brand",
+          "description": "The value reported as Build.BRAND.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "samsung",
+          "values": null
+        },
+        {
+          "key": "manufacturer",
+          "title": "Manufacturer",
+          "description": "The value reported as Build.MANUFACTURER.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "samsung",
+          "values": null
+        },
+        {
+          "key": "model",
+          "title": "Model",
+          "description": "The value reported as Build.MODEL.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "SM-X710",
+          "values": null
+        },
+        {
+          "key": "device",
+          "title": "Device",
+          "description": "The value reported as Build.DEVICE.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "qssi",
+          "values": null
+        },
+        {
+          "key": "product",
+          "title": "Product",
+          "description": "The value reported as Build.PRODUCT.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "gts9wifixx",
+          "values": null
+        },
+        {
+          "key": "board",
+          "title": "Board",
+          "description": "The value reported as Build.BOARD.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "kalama",
+          "values": null
+        },
+        {
+          "key": "hardware",
+          "title": "Hardware",
+          "description": "The value reported as Build.HARDWARE.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "qcom",
+          "values": null
+        },
+        {
+          "key": "cpuAbi",
+          "title": "CPU ABI",
+          "description": "The value reported as Build.CPU_ABI.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "arm64-v8a",
+          "values": null
+        },
+        {
+          "key": "socManufacturer",
+          "title": "SoC manufacturer",
+          "description": "The value reported as Build.SOC_MANUFACTURER.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "QTI",
+          "values": null
+        },
+        {
+          "key": "socModel",
+          "title": "SoC model",
+          "description": "The value reported as Build.SOC_MODEL.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "SM8550",
+          "values": null
+        },
+        {
+          "key": "fingerprint",
+          "title": "Fingerprint",
+          "description": "The value reported as Build.FINGERPRINT. Keep the brand, product, device, build ID, build type and tags consistent with it.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "samsung/gts9wifixx/qssi:14/UP1A.231005.007/X710XXU5BYA1:user/release-keys",
+          "values": null
+        },
+        {
+          "key": "id",
+          "title": "Build ID",
+          "description": "The value reported as Build.ID.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "UP1A.231005.007",
+          "values": null
+        },
+        {
+          "key": "display",
+          "title": "Display",
+          "description": "The value reported as Build.DISPLAY.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "UP1A.231005.007.X710XXU5BYA1",
+          "values": null
+        },
+        {
+          "key": "type",
+          "title": "Build type",
+          "description": "The value reported as Build.TYPE.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "user",
+          "values": null
+        },
+        {
+          "key": "tags",
+          "title": "Tags",
+          "description": "The value reported as Build.TAGS.",
+          "required": false,
+          "type": "kotlin.String",
+          "default": "release-keys",
+          "values": null
+        }
+      ]
     },
     {
       "name": "Change package name",
@@ -733,7 +951,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -779,6 +997,7 @@
       "default": false,
       "dependencies": [
         "ResourcePatch",
+        "BytecodePatch",
         "BytecodePatch"
       ],
       "compatiblePackages": [
@@ -793,7 +1012,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -837,9 +1056,7 @@
       "name": "Custom branding",
       "description": "Customize app branding (name and icon)",
       "default": false,
-      "dependencies": [
-        "ResourcePatch"
-      ],
+      "dependencies": [],
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -850,7 +1067,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -886,9 +1103,7 @@
       "name": "Custom branding",
       "description": "Customize app branding (name)",
       "default": false,
-      "dependencies": [
-        "ResourcePatch"
-      ],
+      "dependencies": [],
       "compatiblePackages": [
         {
           "packageName": "com.kakao.talk",
@@ -901,7 +1116,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -940,7 +1155,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -967,7 +1182,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -994,7 +1209,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1023,7 +1238,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1050,7 +1265,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1077,7 +1292,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1104,7 +1319,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1129,7 +1344,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1156,7 +1371,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1183,7 +1398,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1195,9 +1410,11 @@
     },
     {
       "name": "Disable Friend Feed tab",
-      "description": "Disables the Friend Feed tab in KakaoTalk.",
+      "description": "Adds an option to replace the Friend Feed tab with the classic Friends tab.",
       "default": true,
-      "dependencies": [],
+      "dependencies": [
+        "BytecodePatch"
+      ],
       "compatiblePackages": [
         {
           "packageName": "com.kakao.talk",
@@ -1210,7 +1427,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1237,7 +1454,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1262,7 +1479,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1276,7 +1493,9 @@
       "name": "Disable OpenChat feed ad",
       "description": "Disables the OpenChat tab feed ad load and render paths.",
       "default": true,
-      "dependencies": [],
+      "dependencies": [
+        "BytecodePatch"
+      ],
       "compatiblePackages": [
         {
           "packageName": "com.kakao.talk",
@@ -1289,7 +1508,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1315,6 +1534,24 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -1349,7 +1586,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1376,7 +1613,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1405,7 +1642,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1434,7 +1671,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1469,7 +1706,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1496,7 +1733,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1523,7 +1760,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1548,7 +1785,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1560,9 +1797,11 @@
     },
     {
       "name": "Disable chat room list ad",
-      "description": "Disables native and global-region ads in the chat room list.",
+      "description": "Disables chat room list and Call filter ads, including reserved ad rows.",
       "default": true,
-      "dependencies": [],
+      "dependencies": [
+        "BytecodePatch"
+      ],
       "compatiblePackages": [
         {
           "packageName": "com.kakao.talk",
@@ -1575,7 +1814,36 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Disable navigation bar animation",
+      "description": "Adds an option to enter chats without transition delays and show the bottom bar immediately on return.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.kakao.talk",
+          "name": "Kakao Talk",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FEE500",
+          "signatures": [
+            "2b06cc3d47782d7c497c07f17cb5f859cd6bbcb66829f3e67b96b7a44820d2ce"
+          ],
+          "targets": [
+            {
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1604,7 +1872,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1629,7 +1897,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1656,7 +1924,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1669,7 +1937,7 @@
     {
       "name": "Enable Markdown",
       "description": "Render plain text messages with markdown-style formatting.",
-      "default": true,
+      "default": false,
       "dependencies": [
         "BytecodePatch"
       ],
@@ -1685,7 +1953,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1710,8 +1978,80 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enable local handwriting search",
+      "description": "Uses the on-device ML engine to index and search handwriting.",
+      "default": true,
+      "dependencies": [
+        "RawResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.onyx.galaxy.global.note",
+          "name": "StarNote",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D8AFF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.5.4",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.3",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Enable navigation live updates",
+      "description": "Converts Now Bar navigation notifications to Android Live Updates on Android 16 or newer.",
+      "default": true,
+      "dependencies": [
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.nhn.android.nmap",
+          "name": "NAVER Map",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#03C75A",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "6.11.2.2",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "6.10.0.16",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "6.9.1.3",
+              "isExperimental": true,
               "minSdk": null,
               "description": null
             }
@@ -1768,7 +2108,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1795,7 +2135,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1824,7 +2164,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1851,7 +2191,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1867,8 +2207,7 @@
       "default": true,
       "dependencies": [
         "BytecodePatch",
-        "BytecodePatch",
-        "ResourcePatch"
+        "BytecodePatch"
       ],
       "compatiblePackages": [
         {
@@ -1880,7 +2219,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1909,7 +2248,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1936,7 +2275,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1961,7 +2300,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1990,7 +2329,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2019,7 +2358,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2046,7 +2385,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2073,7 +2412,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2088,8 +2427,7 @@
       "description": "Adds a setting to hide the Page N indicators between pages in post lists.",
       "default": true,
       "dependencies": [
-        "BytecodePatch",
-        "ResourcePatch"
+        "BytecodePatch"
       ],
       "compatiblePackages": [
         {
@@ -2101,7 +2439,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2130,7 +2468,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2157,7 +2495,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2186,7 +2524,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2215,7 +2553,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2250,7 +2588,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2277,7 +2615,56 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Ad Balloon banner",
+      "description": "Removes Ad Balloon banners displayed over the live player.",
+      "default": true,
+      "dependencies": [],
+      "compatiblePackages": [
+        {
+          "packageName": "kr.co.nowcom.mobile.afreeca",
+          "name": "SOOP",
+          "description": null,
+          "apkFileType": "APK",
+          "appIconColor": "#0068FF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.29.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.28.5",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2304,7 +2691,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2328,6 +2715,24 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2362,7 +2767,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2375,33 +2780,6 @@
     {
       "name": "Remove OpenLink chat room list ad",
       "description": "Removes the OpenLink chat room list ad.",
-      "default": true,
-      "dependencies": [],
-      "compatiblePackages": [
-        {
-          "packageName": "com.kakao.talk",
-          "name": "Kakao Talk",
-          "description": null,
-          "apkFileType": "APKM",
-          "appIconColor": "#FEE500",
-          "signatures": [
-            "2b06cc3d47782d7c497c07f17cb5f859cd6bbcb66829f3e67b96b7a44820d2ce"
-          ],
-          "targets": [
-            {
-              "version": "26.7.2",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Remove Short-form Tab",
-      "description": "Removes the Short-form tab from the now fragment.",
       "default": true,
       "dependencies": [
         "BytecodePatch"
@@ -2418,7 +2796,36 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove Short-form Tab",
+      "description": "Removes the Short-form tab from the now screen.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.kakao.talk",
+          "name": "Kakao Talk",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FEE500",
+          "signatures": [
+            "2b06cc3d47782d7c497c07f17cb5f859cd6bbcb66829f3e67b96b7a44820d2ce"
+          ],
+          "targets": [
+            {
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2442,6 +2849,24 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2474,6 +2899,24 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.29.3",
               "isExperimental": false,
               "minSdk": null,
@@ -2504,6 +2947,24 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2538,7 +2999,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2565,7 +3026,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2589,6 +3050,24 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2621,6 +3100,24 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.29.3",
               "isExperimental": false,
               "minSdk": null,
@@ -2651,6 +3148,24 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2683,6 +3198,24 @@
           "signatures": null,
           "targets": [
             {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "8.29.3",
               "isExperimental": false,
               "minSdk": null,
@@ -2690,6 +3223,35 @@
             },
             {
               "version": "8.28.5",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove local connect tab",
+      "description": "Adds an option to remove the local connect tab from the bottom navigation bar.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.kakao.talk",
+          "name": "Kakao Talk",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FEE500",
+          "signatures": [
+            "2b06cc3d47782d7c497c07f17cb5f859cd6bbcb66829f3e67b96b7a44820d2ce"
+          ],
+          "targets": [
+            {
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2713,6 +3275,24 @@
           "appIconColor": "#0068FF",
           "signatures": null,
           "targets": [
+            {
+              "version": "8.33.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.31.3",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "8.30.1",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "8.29.3",
               "isExperimental": false,
@@ -2747,7 +3327,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2759,7 +3339,36 @@
     },
     {
       "name": "Remove shop tab",
-      "description": "Removes the shop tab from the bottom navigation bar.",
+      "description": "Adds an option to remove the shop tab from the bottom navigation bar.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.kakao.talk",
+          "name": "Kakao Talk",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FEE500",
+          "signatures": [
+            "2b06cc3d47782d7c497c07f17cb5f859cd6bbcb66829f3e67b96b7a44820d2ce"
+          ],
+          "targets": [
+            {
+              "version": "26.9.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Remove tab banner ads",
+      "description": "Removes main tab banners and disables AdFit talk banners.",
       "default": true,
       "dependencies": [],
       "compatiblePackages": [
@@ -2774,7 +3383,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2801,7 +3410,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2834,7 +3443,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2850,7 +3459,6 @@
       "default": true,
       "dependencies": [
         "BytecodePatch",
-        "ResourcePatch",
         "ResourcePatch"
       ],
       "compatiblePackages": [
@@ -2863,7 +3471,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2891,7 +3499,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2922,7 +3530,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2955,7 +3563,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -2985,6 +3593,39 @@
       ]
     },
     {
+      "name": "Show message details",
+      "description": "Adds a long-press action to inspect the complete ChatLog object, including inherited and message-specific fields, as JSON.",
+      "default": true,
+      "dependencies": [
+        "BytecodePatch",
+        "ResourcePatch",
+        "BytecodePatch",
+        "BytecodePatch",
+        "ResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.kakao.talk",
+          "name": "Kakao Talk",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#FEE500",
+          "signatures": [
+            "2b06cc3d47782d7c497c07f17cb5f859cd6bbcb66829f3e67b96b7a44820d2ce"
+          ],
+          "targets": [
+            {
+              "version": "26.9.0",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Show message read receipts",
       "description": "Shows the members who have or have not read each chat message.",
       "default": true,
@@ -3007,7 +3648,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3034,7 +3675,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3061,7 +3702,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3088,7 +3729,7 @@
           "signatures": null,
           "targets": [
             {
-              "version": "5.3.4",
+              "version": "5.3.20",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3115,7 +3756,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3142,7 +3783,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3169,7 +3810,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3196,7 +3837,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3225,7 +3866,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -3249,6 +3890,24 @@
           "appIconColor": "#0096FA",
           "signatures": null,
           "targets": [
+            {
+              "version": "1.5.0.16",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.0.11",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.0.10",
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
             {
               "version": "1.5.0.9",
               "isExperimental": false,
@@ -3297,6 +3956,72 @@
       "options": []
     },
     {
+      "name": "Unlock Premium features",
+      "description": "Enables local premium features and raises the local note creation quota.",
+      "default": true,
+      "dependencies": [
+        "RawResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.onyx.galaxy.global.note",
+          "name": "StarNote",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D8AFF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.5.4",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.3",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Use local ML for Smart HWR",
+      "description": "Uses the on-device ML engine instead of SuNia for Smart HWR.",
+      "default": true,
+      "dependencies": [
+        "RawResourcePatch"
+      ],
+      "compatiblePackages": [
+        {
+          "packageName": "com.onyx.galaxy.global.note",
+          "name": "StarNote",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D8AFF",
+          "signatures": null,
+          "targets": [
+            {
+              "version": "1.5.4",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "1.5.3",
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
       "name": "Version info patch",
       "description": "Patches the version info to include '(ReVanced)' in the version string.",
       "default": true,
@@ -3313,7 +4038,7 @@
           ],
           "targets": [
             {
-              "version": "26.7.2",
+              "version": "26.9.0",
               "isExperimental": false,
               "minSdk": null,
               "description": null
