@@ -1,3 +1,9 @@
+# [1.6.0-dev.9](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0-dev.8...v1.6.0-dev.9) (2026-11-25)
+
+
+### Features
+
+
 # [1.6.0-dev.8](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0-dev.7...v1.6.0-dev.8) (2026-11-25)
 
 
