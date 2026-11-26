@@ -1,3 +1,13 @@
+# [1.6.0-dev.12](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0-dev.11...v1.6.0-dev.12) (2026-11-26)
+
+
+### Bug Fixes
+
+
+
+### Features
+
+
 # [1.6.0-dev.11](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0-dev.10...v1.6.0-dev.11) (2026-11-26)
 
 
