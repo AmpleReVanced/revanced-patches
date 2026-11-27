@@ -1,3 +1,33 @@
+# [1.6.0](https://github.com/AmpleReVanced/revanced-patches/compare/v1.5.0...v1.6.0) (2026-11-27)
+
+
+### Bug Fixes
+
+* **dcinside:** block every ad placement and skip ad SDK initialization ([af4d593](https://github.com/AmpleReVanced/revanced-patches/commit/af4d59362c94b142fcc19ef4aa8c6ae22a419666))
+* **dcinside:** hide spacers left behind by hidden home components ([c384883](https://github.com/AmpleReVanced/revanced-patches/commit/c38488344709c58931cb143b298c04d63d48514e))
+* **dcinside:** match ad placement key on OneStore builds ([01a5c3a](https://github.com/AmpleReVanced/revanced-patches/commit/01a5c3a6f59b38226f0bf3ebf0277bbaa2f70043))
+* **dcinside:** restore shared home component helpers to fix compilation ([378c8cf](https://github.com/AmpleReVanced/revanced-patches/commit/378c8cf201c6b34f588bffc80ad98a3ef2ef3a5b))
+* **dcinside:** show the author identifier in post lists again ([3c1476b](https://github.com/AmpleReVanced/revanced-patches/commit/3c1476b36bdbf29c55857736ea5a55a5c2b91477))
+* **dcinside:** stop the image ad patch from breaking OneStore class verification ([f8823fc](https://github.com/AmpleReVanced/revanced-patches/commit/f8823fc546a1e515df367fdd443e21fd2d47566c))
+* **settings:** prevent crashes from stale persisted preference values ([c304fbb](https://github.com/AmpleReVanced/revanced-patches/commit/c304fbb9e5a747e9fa2c9f14d6d7f387e921b809))
+
+
+### Features
+
+* **dcinside:** support version `5.3.25` ([80b0bf5](https://github.com/AmpleReVanced/revanced-patches/commit/80b0bf56f7badc6705bf41d0cdfb2da367d2a94d))
+* **dcinside:** support version `5.3.30` ([0fa2725](https://github.com/AmpleReVanced/revanced-patches/commit/0fa2725917721544c35e455405bd796d753b8c79))
+* **flexcil:** support version `1.5.1.7` ([2dc150e](https://github.com/AmpleReVanced/revanced-patches/commit/2dc150ec66f066324d070e534c75912f92512faa))
+* **navermap:** support version `6.12.2.4` ([1d8b36e](https://github.com/AmpleReVanced/revanced-patches/commit/1d8b36ee5f1a44cb678f605d8e169f1102dfcd47))
+* **navermap:** support version `6.13.1.2` ([924e093](https://github.com/AmpleReVanced/revanced-patches/commit/924e0936442b2008e0ba0313e41e5419b86a998f))
+* **samsung-keyboard:** support version `5.9.50.10` ([5d8d1ff](https://github.com/AmpleReVanced/revanced-patches/commit/5d8d1ffe36a232134cf81d7e4e32d5622e042f51))
+* **soop:** support version `8.36.2` ([2a3c2d7](https://github.com/AmpleReVanced/revanced-patches/commit/2a3c2d7e3da2ed4aa9c1b0029b2ddac33f07d1fa))
+* **starnote:** support version `1.5.4.1` ([440f3d0](https://github.com/AmpleReVanced/revanced-patches/commit/440f3d0865f5fbace67f5f4363b87cc0cd4fb7b0))
+
+
+### Performance Improvements
+
+* speed up patching with indexed fingerprints ([5e28f81](https://github.com/AmpleReVanced/revanced-patches/commit/5e28f817debac3cdb8a5710b73146d68c2a038c2))
+
 # [1.6.0-dev.15](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0-dev.14...v1.6.0-dev.15) (2026-11-27)
 
 
