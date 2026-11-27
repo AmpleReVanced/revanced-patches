@@ -4,7 +4,7 @@
 ## 🩹 Patches list
 
 <!-- PATCHES_START -->
-> **[v1.5.0](https://github.com/AmpleReVanced/revanced-patches/releases/tag/v1.5.0)**&nbsp;&nbsp;•&nbsp;&nbsp;`main`&nbsp;&nbsp;•&nbsp;&nbsp;47 patches total
+> **[v1.6.0-dev.15](https://github.com/AmpleReVanced/revanced-patches/releases/tag/v1.6.0-dev.15)**&nbsp;&nbsp;•&nbsp;&nbsp;`dev`&nbsp;&nbsp;•&nbsp;&nbsp;47 patches total
 
 <details>
 <summary>📦 dcinside&nbsp;&nbsp;•&nbsp;&nbsp;26 patches</summary>
@@ -12,7 +12,7 @@
 
 **🎯 Supported versions:**
 
-| 5.3.20 |
+| 5.3.30 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -30,7 +30,6 @@
 | [Disable Image Ad](#disable-image-ad) | Disables the image ad in the app. |  |
 | [Disable ad controller](#disable-ad-controller) | Disables the ad controller that manages ads in the app. |  |
 | [Disable update check](#disable-update-check) | Disables the app's update check. |  |
-| [Enable OneStore feature](#enable-onestore-feature) | Enables the OneStore feature in DC Inside app. |  |
 | [Filter recently viewed posts by gallery](#filter-recently-viewed-posts-by-gallery) | Adds a gallery filter below the recently viewed posts filters, which narrows the list down to the posts of a single gallery. |  |
 | [Gallery watch mode](#gallery-watch-mode) | Keeps gallery auto-refresh active, highlights newly arrived posts, and optionally alerts with sound or vibration while the gallery is open. |  |
 | [Hide DC official notices](#hide-dc-official-notices) | Hides official DCInside operator notices from gallery notice lists. |  |
@@ -42,6 +41,7 @@
 | [Render big DCCon as normal size](#render-big-dccon-as-normal-size) | Adds a setting to render big DCCon at normal DCCon size. |  |
 | [Restore old post icons](#restore-old-post-icons) | Adds a setting to restore DCInside 4.7.x post list and read footer icons. |  |
 | [Show author identifier](#show-author-identifier) | Adds options to show the author identifier next to the nickname in posts, post lists, comments, and the recently-viewed posts list. The recently-viewed list only shows it for posts opened after this patch is installed. |  |
+| [Show live best on home](#show-live-best-on-home) | Shows real-time best posts instead of recommended posts on the home screen. |  |
 | [Spoof Signature](#spoof-signature) | Spoofs the app signature to bypass integrity checks. |  |
 
 </details>
@@ -52,8 +52,8 @@
 
 **🎯 Supported versions:**
 
-| 1.5.0.16 | 1.5.0.11 | 1.5.0.10 | 1.5.0.9 | 1.5.0.8 | 1.5.0.7 | 1.4.4.14 | 1.4.4.12 | 1.4.4.10 | 1.4.4.9 |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| 1.5.1.7 | 1.5.0.16 | 1.5.0.11 | 1.5.0.10 | 1.5.0.9 | 1.5.0.8 | 1.5.0.7 | 1.4.4.14 | 1.4.4.12 | 1.4.4.10 | 1.4.4.9 |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -68,7 +68,7 @@
 
 **🎯 Supported versions:**
 
-| 🧪&nbsp;1.5.4 | 🧪&nbsp;1.5.3 |
+| 🧪&nbsp;1.5.4.1 | 🧪&nbsp;1.5.3 |
 | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
@@ -86,8 +86,8 @@
 
 **🎯 Supported versions:**
 
-| 8.33.0 | 8.31.3 | 8.30.1 | 8.29.3 | 8.28.5 |
-| :---: | :---: | :---: | :---: | :---: |
+| 8.36.2 |
+| :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -111,8 +111,8 @@
 
 **🎯 Supported versions:**
 
-| 🧪&nbsp;6.11.2.2 | 🧪&nbsp;6.10.0.16 | 🧪&nbsp;6.9.1.3 |
-| :---: | :---: | :---: |
+| 🧪&nbsp;6.13.1.2 | 🧪&nbsp;6.12.2.4 | 🧪&nbsp;6.11.2.2 | 🧪&nbsp;6.10.0.16 | 🧪&nbsp;6.9.1.3 |
+| :---: | :---: | :---: | :---: | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |
 |----------|----------------|-----------|
@@ -126,7 +126,7 @@
 
 **🎯 Supported versions:**
 
-| 5.9.40.48 |
+| 5.9.50.10 |
 | :---: |
 
 | 💊&nbsp;Patch | 📜&nbsp;Description | ⚙️&nbsp;Options |

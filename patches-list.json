@@ -1,13 +1,12 @@
 {
-  "version": "1.5.0",
+  "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
+  "version": "1.6.0-dev.15",
   "patches": [
     {
       "name": "Add notification shortcut",
       "description": "Adds a notification shortcut button above quick write in the post list.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -16,9 +15,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -32,13 +33,7 @@
       "name": "Add settings",
       "description": "Adds a Morphe settings entry to the DCInside settings screen.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch",
-        "ResourcePatch",
-        "ResourcePatch",
-        "ResourcePatch",
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -47,9 +42,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -63,7 +60,7 @@
       "name": "Add settings resources",
       "description": "Adds Morphe settings resources to the app.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -72,9 +69,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -88,7 +87,7 @@
       "name": "Add shared user ID",
       "description": "Adds or updates the sharedUserId attribute in the app's manifest. This allows multiple apps with the same sharedUserId to share data and run in the same process. Use with caution as this can affect app permissions and data isolation.",
       "default": false,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": null,
       "options": [
         {
@@ -108,7 +107,7 @@
       "name": "Adjust image download menu",
       "description": "Moves the image download menu buttons upward by adding bottom padding.",
       "default": false,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -117,9 +116,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -143,9 +144,7 @@
       "name": "Bypass getText",
       "description": "Bypasses the integrity check for getText.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -154,9 +153,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -170,7 +171,7 @@
       "name": "Bypass login",
       "description": "Skips the mandatory account sign-in on launch and opens the app directly.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.flexcil.flexcilnote",
@@ -179,63 +180,81 @@
           "apkFileType": "XAPK",
           "appIconColor": "#0096FA",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "1.5.1.7",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "1.5.0.16",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.11",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.10",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.9",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.8",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.7",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.4.4.14",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.4.4.12",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.4.4.10",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.4.4.9",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -249,9 +268,7 @@
       "name": "Bypass login",
       "description": "Skips the mandatory account sign-in on launch and opens the app directly.",
       "default": true,
-      "dependencies": [
-        "RawResourcePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.onyx.galaxy.global.note",
@@ -260,15 +277,18 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D8AFF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.5.4",
+              "version": "1.5.4.1",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.3",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
@@ -282,11 +302,7 @@
       "name": "Change package name",
       "description": "Appends \".revanced\" to the package name by default. For DCinside only",
       "default": false,
-      "dependencies": [
-        "ResourcePatch",
-        "BytecodePatch",
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -295,9 +311,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -341,7 +359,7 @@
       "name": "Custom branding",
       "description": "Customize app branding (name and icon)",
       "default": false,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -350,9 +368,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -388,9 +408,7 @@
       "name": "Dimens Patch",
       "description": "reassigns ad_minimum_height to 0dp to remove ads from the app.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -399,9 +417,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -415,7 +435,7 @@
       "name": "Disable Comment Ad",
       "description": "Disables the comment ad in the app.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -424,9 +444,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -440,9 +462,7 @@
       "name": "Disable DCCon loading",
       "description": "Adds settings to block DCCon image loading in posts and replies.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -451,9 +471,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -467,7 +489,7 @@
       "name": "Disable Image Ad",
       "description": "Disables the image ad in the app.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -476,9 +498,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -492,9 +516,7 @@
       "name": "Disable P2P",
       "description": "Disables SOOP peer-assisted grid streaming.",
       "default": true,
-      "dependencies": [
-        "ResourcePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -503,33 +525,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -543,7 +543,7 @@
       "name": "Disable Sentry telemetry",
       "description": "Disables Sentry telemetry. See https://sentry.io/for/android/ for more information.",
       "default": false,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": null,
       "options": []
     },
@@ -551,7 +551,7 @@
       "name": "Disable ad controller",
       "description": "Disables the ad controller that manages ads in the app.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -560,9 +560,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -576,7 +578,7 @@
       "name": "Disable update check",
       "description": "Disables the app's update check.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -585,34 +587,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            }
-          ]
-        }
-      ],
-      "options": []
-    },
-    {
-      "name": "Enable OneStore feature",
-      "description": "Enables the OneStore feature in DC Inside app.",
-      "default": true,
-      "dependencies": [],
-      "compatiblePackages": [
-        {
-          "packageName": "com.dcinside.app.android",
-          "name": "dcinside",
-          "description": null,
-          "apkFileType": "XAPK",
-          "appIconColor": "#3D4491",
-          "signatures": null,
-          "targets": [
-            {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -626,9 +605,7 @@
       "name": "Enable local handwriting search",
       "description": "Uses the on-device ML engine to index and search handwriting.",
       "default": true,
-      "dependencies": [
-        "RawResourcePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.onyx.galaxy.global.note",
@@ -637,15 +614,18 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D8AFF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.5.4",
+              "version": "1.5.4.1",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.3",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
@@ -659,9 +639,7 @@
       "name": "Enable navigation live updates",
       "description": "Converts Now Bar navigation notifications to Android Live Updates on Android 16 or newer.",
       "default": true,
-      "dependencies": [
-        "ResourcePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.nhn.android.nmap",
@@ -670,21 +648,39 @@
           "apkFileType": "XAPK",
           "appIconColor": "#03C75A",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "6.13.1.2",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
+              "version": "6.12.2.4",
+              "versionCodes": null,
+              "isExperimental": true,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "6.11.2.2",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
             },
             {
               "version": "6.10.0.16",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
             },
             {
               "version": "6.9.1.3",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
@@ -698,11 +694,7 @@
       "name": "Enable non-One UI ROM support",
       "description": "Makes Samsung Keyboard installable and usable on non-One UI ROMs.",
       "default": true,
-      "dependencies": [
-        "ResourcePatch",
-        "ResourcePatch",
-        "ResourcePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.samsung.android.honeyboard",
@@ -711,9 +703,16 @@
           "apkFileType": "APK",
           "appIconColor": null,
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.9.40.48",
+              "version": "5.9.50.10",
+              "versionCodes": {
+                "ARM64_V8A": 595010300,
+                "ARMEABI_V7A": 595010300,
+                "X86_64": 595010300,
+                "X86": 595010300
+              },
               "isExperimental": false,
               "minSdk": 33,
               "description": null
@@ -727,9 +726,7 @@
       "name": "Filter recently viewed posts by gallery",
       "description": "Adds a gallery filter below the recently viewed posts filters, which narrows the list down to the posts of a single gallery.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -738,9 +735,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -754,10 +753,7 @@
       "name": "Gallery watch mode",
       "description": "Keeps gallery auto-refresh active, highlights newly arrived posts, and optionally alerts with sound or vibration while the gallery is open.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch",
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -766,9 +762,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -782,9 +780,7 @@
       "name": "Hide DC official notices",
       "description": "Hides official DCInside operator notices from gallery notice lists.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -793,9 +789,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -809,7 +807,7 @@
       "name": "Hide Main Ad",
       "description": "Hides the main ad in the app.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -818,9 +816,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -834,9 +834,7 @@
       "name": "Hide home components",
       "description": "Adds settings to hide selected DCInside home screen components.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -845,9 +843,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -861,9 +861,7 @@
       "name": "Hide mini gallery cover image",
       "description": "Adds a setting to hide the mini gallery cover image above post lists.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -872,9 +870,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -888,9 +888,7 @@
       "name": "Hide post list page indicators",
       "description": "Adds a setting to hide the Page N indicators between pages in post lists.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -899,9 +897,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -915,7 +915,7 @@
       "name": "Register settings activity",
       "description": "Registers the Morphe settings activity in the app manifest.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -924,9 +924,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -940,7 +942,7 @@
       "name": "Remove Ad Balloon banner",
       "description": "Removes Ad Balloon banners displayed over the live player.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -949,33 +951,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -989,7 +969,7 @@
       "name": "Remove Catch ads",
       "description": "Removes the ads inserted between clips in the Catch feed by reporting no ad slots.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -998,33 +978,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1038,7 +996,7 @@
       "name": "Remove VOD ads",
       "description": "Removes VOD pre-roll ads by reporting every stream as QuickView Plus to the player's own ad-skip check.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -1047,33 +1005,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1087,7 +1023,7 @@
       "name": "Remove banner ads",
       "description": "Removes the VOD companion and search banner ads.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -1096,33 +1032,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1136,7 +1050,7 @@
       "name": "Remove exit dialog ad",
       "description": "Removes the ad area shown in the app-exit confirmation dialog, keeping the dialog itself.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -1145,33 +1059,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1185,7 +1077,7 @@
       "name": "Remove intro ads",
       "description": "Removes the image, video and cinema intro ad banners shown on launch.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -1194,33 +1086,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1234,7 +1104,7 @@
       "name": "Remove list banner ads",
       "description": "Removes the native banner ads under the live player and in feeds by stopping their ad request, so no banner is fetched or shown.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -1243,33 +1113,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1283,7 +1131,7 @@
       "name": "Remove live ads",
       "description": "Removes the live pre-roll ad by routing every ad decision into the app's own no-video path so the stream starts immediately.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -1292,33 +1140,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1332,7 +1158,7 @@
       "name": "Remove live banner ads",
       "description": "Removes the banner ads shown under the live player by stopping their driver from attaching the banner fragments.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -1341,33 +1167,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1381,7 +1185,7 @@
       "name": "Remove main board ads",
       "description": "Removes the native \"main board\" banner ad shown in feeds and under the live player.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "kr.co.nowcom.mobile.afreeca",
@@ -1390,33 +1194,11 @@
           "apkFileType": "APK",
           "appIconColor": "#0068FF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "8.33.0",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.31.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.30.1",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.29.3",
-              "isExperimental": false,
-              "minSdk": null,
-              "description": null
-            },
-            {
-              "version": "8.28.5",
+              "version": "8.36.2",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1430,9 +1212,7 @@
       "name": "Render big DCCon as normal size",
       "description": "Adds a setting to render big DCCon at normal DCCon size.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -1441,9 +1221,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1457,10 +1239,7 @@
       "name": "Restore old post icons",
       "description": "Adds a setting to restore DCInside 4.7.x post list and read footer icons.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch",
-        "ResourcePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -1469,9 +1248,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1485,10 +1266,7 @@
       "name": "Show author identifier",
       "description": "Adds options to show the author identifier next to the nickname in posts, post lists, comments, and the recently-viewed posts list. The recently-viewed list only shows it for posts opened after this patch is installed.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch",
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -1497,9 +1275,38 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Show live best on home",
+      "description": "Shows real-time best posts instead of recommended posts on the home screen.",
+      "default": true,
+      "category": null,
+      "compatiblePackages": [
+        {
+          "packageName": "com.dcinside.app.android",
+          "name": "dcinside",
+          "description": null,
+          "apkFileType": "XAPK",
+          "appIconColor": "#3D4491",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1513,9 +1320,7 @@
       "name": "Spoof Signature",
       "description": "Spoofs the app signature to bypass integrity checks.",
       "default": true,
-      "dependencies": [
-        "BytecodePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.dcinside.app.android",
@@ -1524,9 +1329,11 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D4491",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "5.3.20",
+              "version": "5.3.30",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1540,7 +1347,7 @@
       "name": "Unlock Premium features",
       "description": "Enables app features locked behind the subscription paywall.",
       "default": true,
-      "dependencies": [],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.flexcil.flexcilnote",
@@ -1549,63 +1356,81 @@
           "apkFileType": "XAPK",
           "appIconColor": "#0096FA",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
+              "version": "1.5.1.7",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": null,
+              "description": null
+            },
+            {
               "version": "1.5.0.16",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.11",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.10",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.9",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.8",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.0.7",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.4.4.14",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.4.4.12",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.4.4.10",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.4.4.9",
+              "versionCodes": null,
               "isExperimental": false,
               "minSdk": null,
               "description": null
@@ -1619,9 +1444,7 @@
       "name": "Unlock Premium features",
       "description": "Enables local premium features and raises the local note creation quota.",
       "default": true,
-      "dependencies": [
-        "RawResourcePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.onyx.galaxy.global.note",
@@ -1630,15 +1453,18 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D8AFF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.5.4",
+              "version": "1.5.4.1",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.3",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
@@ -1652,9 +1478,7 @@
       "name": "Use local ML for Smart HWR",
       "description": "Uses the on-device ML engine instead of SuNia for Smart HWR.",
       "default": true,
-      "dependencies": [
-        "RawResourcePatch"
-      ],
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.onyx.galaxy.global.note",
@@ -1663,15 +1487,18 @@
           "apkFileType": "XAPK",
           "appIconColor": "#3D8AFF",
           "signatures": null,
+          "formFactor": "MOBILE",
           "targets": [
             {
-              "version": "1.5.4",
+              "version": "1.5.4.1",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
             },
             {
               "version": "1.5.3",
+              "versionCodes": null,
               "isExperimental": true,
               "minSdk": null,
               "description": null
