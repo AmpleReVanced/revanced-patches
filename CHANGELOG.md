@@ -1,3 +1,10 @@
+# [1.7.0-dev.1](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0...v1.7.0-dev.1) (2026-11-29)
+
+
+### Features
+
+* **dcinside:** support version `5.3.32` ([860a977](https://github.com/AmpleReVanced/revanced-patches/commit/860a97765bad66e4f9fc9a31814d4ca5176ac021))
+
 # [1.6.0](https://github.com/AmpleReVanced/revanced-patches/compare/v1.5.0...v1.6.0) (2026-11-27)
 
 
