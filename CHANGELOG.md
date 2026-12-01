@@ -1,3 +1,10 @@
+# [1.7.0-dev.2](https://github.com/AmpleReVanced/revanced-patches/compare/v1.7.0-dev.1...v1.7.0-dev.2) (2026-12-01)
+
+
+### Features
+
+* **kakaotalk:** support version `26.10.1` ([76f5a35](https://github.com/AmpleReVanced/revanced-patches/commit/76f5a35de87217a410c6099d51eab8a169db4ecd))
+
 # [1.7.0-dev.1](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0...v1.7.0-dev.1) (2026-11-29)
 
 
