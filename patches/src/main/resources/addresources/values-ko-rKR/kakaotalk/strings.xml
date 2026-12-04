@@ -63,7 +63,7 @@
     <string name="morphe_settings_patch_show_hidden_message_author">가리기·내보내기 한 사람 표시</string>
     <string name="morphe_settings_patch_member_memo_nickname">닉네임 옆에 멤버 메모 표시</string>
     <string name="morphe_settings_patch_disable_99_unread_limit">읽지 않은 수 전체 표시</string>
-    <string name="morphe_settings_patch_disable_99_unread_limit_summary">읽지 않은 수를 99+로 줄이지 않고 실제 숫자로 표시합니다.</string>
+    <string name="morphe_settings_patch_disable_99_unread_limit_summary">읽지 않은 수를 99+로 줄이지 않고 숫자로 표시합니다. 참여자가 99명 이상인 채팅방에서는 표시된 수가 실제와 다를 수 있습니다.</string>
     <string name="morphe_settings_patch_allow_invisible_characters">투명 문자 허용</string>
     <string name="morphe_settings_patch_allow_invisible_characters_summary">입력창과 표시되는 메시지에서 폭 없는 공백을 비롯한 투명 문자가 제거되지 않고 그대로 남습니다.</string>
     <string name="morphe_settings_patch_allow_profile_media_download">프로필 사진/배경 저장 허용</string>
@@ -140,8 +140,8 @@
     <string name="morphe_settings_restart_required">이 변경사항을 적용하려면 앱을 다시 시작해야 합니다.</string>
     <string name="morphe_settings_restart_required_restart">재시작</string>
     <string name="morphe_pref_open_chat_room_comment_disabled_summary">켜면 오픈채팅에서 댓글 대신 답장을 사용합니다.</string>
-    <string name="morphe_pref_disable_99_unread_limit_summary">읽지 않은 수를 99+로 줄이지 않고 실제 숫자로 표시합니다.</string>
-    <string name="morphe_pref_show_message_read_receipts_summary">메시지 옆의 시간과 읽지 않은 수를 탭하면 누가 읽었는지 확인할 수 있습니다.</string>
+    <string name="morphe_pref_disable_99_unread_limit_summary">읽지 않은 수를 99+로 줄이지 않고 숫자로 표시합니다. 참여자가 99명 이상인 채팅방에서는 표시된 수가 실제와 다를 수 있습니다.</string>
+    <string name="morphe_pref_show_message_read_receipts_summary">메시지 옆의 시간과 읽지 않은 수를 탭하면 누가 읽었는지 확인할 수 있습니다. 참여자가 99명 이상인 채팅방에서는 개인별 읽음 상태가 실제와 다를 수 있습니다.</string>
     <string name="morphe_pref_block_modified_message_reaction_summary">패치로만 남아 있는 삭제·가려진 메시지에 더블 탭을 비롯한 리액션이 전송되지 않도록 차단합니다.</string>
     <string name="morphe_pref_block_modified_message_reply_summary">패치로만 남아 있는 삭제·가려진 메시지에 스와이프, 그리고 답장·댓글 전송이 되지 않도록 차단합니다.</string>
     <string name="morphe_pref_allow_reply_to_feed_summary">피드 메시지를 스와이프해 답장하거나, 댓글이 켜진 방에서는 댓글을 달 수 있게 합니다. 피드 메시지 답장은 표준 동작이 아닙니다.</string>

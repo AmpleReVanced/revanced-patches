@@ -79,7 +79,7 @@ Second \"item\" text"</string>
     <string name="morphe_settings_patch_show_hidden_message_author">Show who hid messages or removed members</string>
     <string name="morphe_settings_patch_member_memo_nickname">Show member memos next to nicknames</string>
     <string name="morphe_settings_patch_disable_99_unread_limit">Show full unread count</string>
-    <string name="morphe_settings_patch_disable_99_unread_limit_summary">Shows the full unread count instead of limiting the badge to 99+.</string>
+    <string name="morphe_settings_patch_disable_99_unread_limit_summary">Shows the full unread count instead of limiting the badge to 99+. In chats with 99 or more members, the displayed count may be inaccurate.</string>
     <string name="morphe_settings_patch_allow_invisible_characters">Allow invisible characters</string>
     <string name="morphe_settings_patch_allow_invisible_characters_summary">Keeps zero width and other invisible characters instead of stripping them from the chat input and from displayed messages.</string>
     <string name="morphe_settings_patch_allow_profile_media_download">Allow profile media download</string>
@@ -156,11 +156,11 @@ Second \"item\" text"</string>
     <string name="morphe_settings_restart_required">Restart the app to apply this setting.</string>
     <string name="morphe_settings_restart_required_restart">Restart</string>
     <string name="morphe_pref_open_chat_room_comment_disabled_summary">Uses replies instead of comments in open chat when enabled.</string>
-    <string name="morphe_pref_disable_99_unread_limit_summary">Shows the full unread count instead of limiting the badge to 99+.</string>
+    <string name="morphe_pref_disable_99_unread_limit_summary">Shows the full unread count instead of limiting the badge to 99+. In chats with 99 or more members, the displayed count may be inaccurate.</string>
     <string name="morphe_pref_block_modified_message_reaction_summary">Blocks reactions, including the double tap gesture, on deleted or hidden messages that are only kept visible by a patch.</string>
     <string name="morphe_pref_block_modified_message_reply_summary">Stops the swipe gesture, and any reply or comment send, on deleted or hidden messages that are only kept visible by a patch.</string>
     <string name="morphe_pref_allow_reply_to_feed_summary">Lets you swipe feed messages to reply, or to comment where chat room comments are enabled. Replying to feed messages is not standard behavior.</string>
-    <string name="morphe_pref_show_message_read_receipts_summary">Tap the time and unread count next to a message to see which members have read it.</string>
+    <string name="morphe_pref_show_message_read_receipts_summary">Tap the time and unread count next to a message to see which members have read it. In chats with 99 or more members, individual read receipts may be inaccurate.</string>
     <string name="morphe_pref_show_modified_message_sender_profile_summary">Shows the sender’s profile image and nickname in message edit history.</string>
     <string name="morphe_pref_bypass_moat_integrity_check_summary">May be required to launch KakaoPay. This bypasses an integrity detection path. Use at your own risk.</string>
     <string name="morphe_pref_ghost_mode_summary">Prevents typing and activity updates from being sent to the other side.</string>
