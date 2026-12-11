@@ -1,3 +1,23 @@
+# [1.7.0-dev.3](https://github.com/AmpleReVanced/revanced-patches/compare/v1.7.0-dev.2...v1.7.0-dev.3) (2026-12-11)
+
+
+### Features
+
+* **dcinside:** support version `5.3.40` ([9747b3d](https://github.com/AmpleReVanced/revanced-patches/commit/9747b3d292e3c89c16458c771c5b347efcd7d5a7))
+
+# [1.7.0-dev.2](https://github.com/AmpleReVanced/revanced-patches/compare/v1.7.0-dev.1...v1.7.0-dev.2) (2026-12-01)
+
+
+### Features
+
+
+# [1.7.0-dev.1](https://github.com/AmpleReVanced/revanced-patches/compare/v1.6.0...v1.7.0-dev.1) (2026-11-29)
+
+
+### Features
+
+* **dcinside:** support version `5.3.32` ([860a977](https://github.com/AmpleReVanced/revanced-patches/commit/860a97765bad66e4f9fc9a31814d4ca5176ac021))
+
 # [1.6.0](https://github.com/AmpleReVanced/revanced-patches/compare/v1.5.0...v1.6.0) (2026-11-27)
 
 

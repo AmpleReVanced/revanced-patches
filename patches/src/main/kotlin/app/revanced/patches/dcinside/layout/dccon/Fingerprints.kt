@@ -3,12 +3,13 @@ package app.revanced.patches.dcinside.layout.dccon
 import app.morphe.patcher.Fingerprint
 import app.morphe.patcher.methodCall
 import app.morphe.patcher.patch.classDefByOrNull
+import app.morphe.patcher.string
 
 internal object PostDcconImageHandlerFingerprint : Fingerprint(
     isStatic = true,
-    parameters = listOf("Landroid/content/Context;", "L", "Z", "I", "L", "Z", "Z", "I"),
+    parameters = listOf("Landroid/content/Context;", "L", "Z", "I", "L", "Z", "Z", "L", "I"),
     returnType = "L",
-    strings = listOf("dccondetail", "groupIndex"),
+    filters = listOf(string("dccondetail"), string("groupIndex")),
 )
 
 internal object ReplyDcconBindFingerprint : Fingerprint(
