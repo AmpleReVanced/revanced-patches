@@ -1,6 +1,7 @@
 package app.revanced.patches.dcinside.ad.fingerprints
 
 import app.morphe.patcher.Fingerprint
+import app.morphe.patcher.string
 import com.android.tools.smali.dexlib2.AccessFlags
 
 internal object PostReadImageAdViewFingerprint : Fingerprint(
@@ -11,8 +12,8 @@ internal object PostReadImageAdViewFingerprint : Fingerprint(
 )
 
 internal object RefreshImageAdFingerprint : Fingerprint(
-    definingClass = "Lcom/dcinside/app/view/PostReadImageAdView;",
+    classFingerprint = PostReadImageAdViewFingerprint,
     accessFlags = listOf(AccessFlags.PUBLIC, AccessFlags.FINAL),
     returnType = "V",
-    parameters = listOf("Ljava/lang/String;", "I", "L", "L", "L"),
+    filters = listOf(string("and_ad_banner_read_img")),
 )
